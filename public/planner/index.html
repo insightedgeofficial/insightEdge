@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner activities · InsightEdge</title>
+<meta name="claude:search" content="A home page listing twelve short phone activities from a wellbeing planner, one per month. Each opens a small calm game: a breathing orb, a mini crossword, colour splash, hidden objects, a sand garden, a maze, a dice roll and more. Soft colours, simple taps, no scores.">
+<script>
+/* Printed QR codes open this page with #1 to #12 on the end: go straight to that month's activity. */
+(function () {
+  function go() { var m = /^#(\d{1,2})$/.exec(location.hash || ""), n = m ? parseInt(m[1], 10) : 0; if (n >= 1 && n <= 12) location.replace("m" + String(n).padStart(2, "0") + "/index.html"); }
+  go(); window.addEventListener("hashchange", go);
+})();
+</script>
+<link rel="icon" href="shared/brand/Icon.svg">
+<link rel="stylesheet" href="shared/tokens.css">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  .list { display: grid; gap: 10px; margin: 8px 0 20px; }
+  .list a { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--ink); background: var(--card); border: 1.5px dashed var(--line); border-radius: var(--radius); padding: 14px 16px; min-height: 56px; }
+  .list .n { font-size: 12px; letter-spacing: .2em; color: var(--ink-soft); width: 88px; flex: none; white-space: nowrap; }
+  .list .t { font-family: var(--serif); font-size: 20px; }
+</style>
+</head>
+<body>
+<div id="app"><div class="page">
+  <header><p class="label">Wellbeing planner</p><h1>This month's <em>activity</em></h1><p class="intro">Twelve small activities, one for each month.</p></header>
+  <main><nav class="list" id="list"></nav></main>
+  <footer><span>From your wellbeing planner</span><span class="brandmark" role="img" aria-label="InsightEdge"></span></footer>
+</div></div>
+<script>
+["Breathing orb","Mini crossword","Colour splash","Shake it out","Find the hidden objects","Candle blow","Name that feeling","Body beat","One-finger maze","Sand garden","Do the silly move","Daily dice"].forEach(function (t, i) {
+  var n = String(i + 1).padStart(2, "0"), a = document.createElement("a"); a.href = "m" + n + "/index.html";
+  a.innerHTML = '<span class="n">MONTH ' + (i + 1) + '</span><span class="t"></span>'; a.querySelector(".t").textContent = t;
+  document.getElementById("list").appendChild(a);
+});
+</script>
+</body>
+</html>

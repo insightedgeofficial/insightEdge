@@ -1,0 +1,96 @@
+{
+  "title": "Body beat",
+  "titleHtml": "Body <em>beat</em>",
+  "month": 8,
+  "theme": {
+    "ground": "#D7EDE3",
+    "ink": "#25364F",
+    "accent": "#4FA88E",
+    "soft": "#EFF8F3"
+  },
+  "intro": "Follow the light and do the move. Six short rounds.",
+  "spaceNote": "Do this where you have a little space.",
+  "startSoundLabel": "Start with the beat",
+  "startQuietLabel": "Start quietly",
+  "sittingLabel": "I am sitting",
+  "readyText": "Ready?",
+  "roundText": "Round {n} of {total}",
+  "bpmPerRound": [
+    60,
+    66,
+    72,
+    80,
+    88,
+    96
+  ],
+  "patterns": [
+    [
+      "Clap",
+      "Clap",
+      "Clap",
+      "Clap"
+    ],
+    [
+      "Clap",
+      "Stomp",
+      "Clap",
+      "Stomp"
+    ],
+    [
+      "Clap",
+      "Clap",
+      "Stomp",
+      "Hip shake"
+    ],
+    [
+      "Stomp",
+      "Clap",
+      "Hip shake",
+      "Clap"
+    ],
+    [
+      "Hip shake",
+      "Clap",
+      "Stomp",
+      "Stomp"
+    ],
+    [
+      "Clap",
+      "Stomp",
+      "Hip shake",
+      "Stomp"
+    ]
+  ],
+  "repeatsPerRound": 2,
+  "readySeconds": 2,
+  "music": true,
+  "musicVolume": 0.5,
+  "moves": {
+    "Clap": {
+      "colour": "#F5DFA0",
+      "icon": "clap"
+    },
+    "Stomp": {
+      "colour": "#9FD3C1",
+      "icon": "stomp",
+      "seated": "Tap knees"
+    },
+    "Hip shake": {
+      "colour": "#F3C3C3",
+      "icon": "hips",
+      "seated": "Shoulder shimmy"
+    },
+    "Tap knees": {
+      "colour": "#C7D8F0",
+      "icon": "knees"
+    },
+    "Shoulder shimmy": {
+      "colour": "#E2D3EE",
+      "icon": "shoulders"
+    }
+  },
+  "soundDefault": false,
+  "endMessage": "Nice rhythm. How does your body feel now?",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

@@ -1,0 +1,34 @@
+/* Daily dice */
+.diestage { width: 100%; display: grid; place-items: center; padding: 6px 0 2px; }
+.die { width: min(58vw, 220px); aspect-ratio: 1; min-height: 0; padding: 0; background: none; border-radius: 30%; box-shadow: none; color: var(--ink); --edge: var(--line); }
+.die svg { width: 100%; height: 100%; overflow: visible; display: block; }
+.die .face { fill: var(--card); stroke: var(--edge); stroke-width: 4; transition: stroke 400ms var(--ease); filter: drop-shadow(0 10px 14px rgba(0,0,0,.22)); }
+.die .pips circle { fill: var(--ink); }
+.die.glow .face { filter: drop-shadow(0 0 10px var(--edge)) drop-shadow(0 10px 14px rgba(0,0,0,.22)); }
+.die:active { transform: scale(.97); }
+.die.tumble { animation: tumble 700ms cubic-bezier(.3,.7,.4,1) both; }
+@keyframes tumble {
+  0% { transform: translateY(0) rotate(0) scale(1); }
+  30% { transform: translateY(-34px) rotate(160deg) scale(.92); }
+  60% { transform: translateY(-6px) rotate(300deg) scale(.96); }
+  80% { transform: translateY(-10px) rotate(345deg) scale(1); }
+  100% { transform: translateY(0) rotate(360deg) scale(1); }
+}
+.die.fade { opacity: 0; transition: opacity 200ms; }
+.die { transition: opacity 200ms; }
+
+/* the empty planner box under the dice, filled when it lands */
+.dcard { width: 100%; min-height: 172px; border: 1.5px dashed var(--line); border-radius: var(--radius); background: var(--card); overflow: hidden; position: relative; }
+.dcard .inner { padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 10px; opacity: 0; transform: translateY(26px); transition: opacity 420ms var(--ease), transform 420ms var(--ease); visibility: hidden; }
+.dcard.open { border-style: solid; border-color: color-mix(in srgb, var(--cat) 60%, transparent); }
+.dcard.open .inner { opacity: 1; transform: none; visibility: visible; }
+.dcard .cat { margin: 0; font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink); display: flex; align-items: center; gap: 10px; }
+.dcard .cat::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--cat); flex: none; }
+.dcard .act { margin: 0; font-family: var(--serif); font-size: 23px; line-height: 1.28; }
+.dcard .row { margin-top: 4px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+canvas.confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 30; }
+@media (prefers-reduced-motion: reduce) {
+  .die.tumble { animation: none; }
+  .dcard .inner { transform: none; transition: opacity 300ms; }
+}

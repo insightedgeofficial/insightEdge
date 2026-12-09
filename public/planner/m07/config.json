@@ -1,0 +1,128 @@
+{
+  "title": "Name that feeling",
+  "titleHtml": "Name that <em>feeling</em>",
+  "month": 7,
+  "theme": {
+    "ground": "#EBDCEA",
+    "ink": "#43304A",
+    "accent": "#B07FA8",
+    "soft": "#F7F0F6"
+  },
+  "intro": "Six everyday moments. There are no right answers.",
+  "question": "Which feeling fits best for you?",
+  "somethingElseLabel": "Something else",
+  "ownWordPlaceholder": "Type your own word",
+  "nextLabel": "Next",
+  "progressText": "{n} of {total}",
+  "rounds": [
+    {
+      "symbol": "smile",
+      "moment": "Your school friend texts “remember Class 9?” out of nowhere.",
+      "words": [
+        "Happy",
+        "Nervous",
+        "Curious",
+        "Missing them"
+      ],
+      "reflections": {
+        "Happy": "Being remembered by someone from back then is a nice feeling.",
+        "Nervous": "Old friends knew an older you. It's normal to wonder how much has changed.",
+        "Curious": "Of course. Why now, what's new, what made them think of you.",
+        "Missing them": "One message and you realise how much time has quietly passed."
+      },
+      "afterPick": "Old friends have a way of stirring something up."
+    },
+    {
+      "symbol": "sleepy",
+      "moment": "It's 11:40 pm and your to-do list still has six things on it.",
+      "words": [
+        "Overwhelmed",
+        "Tired",
+        "Restless",
+        "Determined"
+      ],
+      "reflections": {
+        "Overwhelmed": "Six things at this hour would feel like sixty to anyone.",
+        "Tired": "Tired is your body's honest answer to a long day.",
+        "Restless": "Too tired to work, too wired to sleep. A very familiar place.",
+        "Determined": "Some nights you get a second wind. Just don't let it run till 3 am."
+      },
+      "afterPick": "Late nights make every list look longer."
+    },
+    {
+      "symbol": "rain",
+      "moment": "The plan got cancelled an hour before, and now it's pouring.",
+      "words": [
+        "Disappointed",
+        "Relieved",
+        "Bored",
+        "Cosy"
+      ],
+      "reflections": {
+        "Disappointed": "You'd been looking forward to it. It's fair to feel let down.",
+        "Relieved": "Honestly, a cancelled plan can feel like a gift. No guilt needed.",
+        "Bored": "The evening suddenly has a hole in it. Boredom gets there first.",
+        "Cosy": "Rain, no plans, maybe chai. Some evenings sort themselves out."
+      },
+      "afterPick": "A sudden free evening can go a lot of ways."
+    },
+    {
+      "symbol": "popper",
+      "moment": "Your mom tells a relative how proud she is of you, while you're standing right there.",
+      "words": [
+        "Warm",
+        "Shy",
+        "Proud",
+        "Surprised"
+      ],
+      "reflections": {
+        "Warm": "Hearing it said out loud, to someone else, hits differently.",
+        "Shy": "Very normal to want the floor to swallow you a little.",
+        "Proud": "Good. Let yourself agree with her for once.",
+        "Surprised": "Sometimes we don't know someone noticed until they say it."
+      },
+      "afterPick": "Being talked about kindly, right in front of you, is a lot to sit through."
+    },
+    {
+      "symbol": "door",
+      "moment": "It's your first day somewhere new and everyone already seems to know each other.",
+      "words": [
+        "Nervous",
+        "Excited",
+        "Shy",
+        "Brave"
+      ],
+      "reflections": {
+        "Nervous": "Most people in that room had their own first day like this.",
+        "Excited": "New places can mean new people worth knowing.",
+        "Shy": "Taking a while to warm up is just how some people are.",
+        "Brave": "Walking in at all is the brave part."
+      },
+      "afterPick": "First days are strange for almost everyone."
+    },
+    {
+      "symbol": "sunrise",
+      "moment": "The power's gone, your phone's at 3%, and there's nothing to do for a bit.",
+      "words": [
+        "Relaxed",
+        "Restless",
+        "Peaceful",
+        "Bored"
+      ],
+      "reflections": {
+        "Relaxed": "Nowhere to be and nothing to check. Enjoy it while it lasts.",
+        "Restless": "Hands looking for a phone that isn't there. Very common.",
+        "Peaceful": "A rare few minutes where nothing is asking anything of you.",
+        "Bored": "Boredom is underrated. It's often where ideas show up."
+      },
+      "afterPick": "Unplanned quiet hits everyone a little differently."
+    }
+  ],
+  "shuffleWords": true,
+  "allowOwnWord": true,
+  "chosenTitle": "Your words today",
+  "toolkitHint": "Need more words? Your feeling wheel is the first page of the toolkit.",
+  "endMessage": "You named six feelings today. Naming a feeling can make it a little easier to hold.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

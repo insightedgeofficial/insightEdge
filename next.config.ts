@@ -1,7 +1,16 @@
 import type {NextConfig} from 'next';
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  /* Planner QR codes: insightedge.org.in/1 to /12 open that month's activity in public/planner.
+     Temporary (307) redirects, so the target can change later without breaking printed codes. */
+  async redirects() {
+    const months = Array.from({length: 12}, (_, i) => ({
+      source: `/${i + 1}`,
+      destination: `/planner/m${String(i + 1).padStart(2, '0')}/index.html`,
+      permanent: false,
+    }));
+    return [...months, {source: '/planner', destination: '/planner/index.html', permanent: false}];
+  },
   typescript: {
     ignoreBuildErrors: true,
   },

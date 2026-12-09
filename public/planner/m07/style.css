@@ -1,0 +1,14 @@
+.fcard { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.sym { width: 86px; height: 86px; border-radius: 50%; background: var(--sage); display: grid; place-items: center; }
+.sym svg { width: 52px; height: 52px; }
+.moment { font-family: var(--serif); font-style: italic; font-size: 21px; line-height: 1.3; margin: 0; }
+.q { font-size: 15px; color: var(--ink-soft); margin: 0; }
+.words { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; }
+.words button { background: var(--card); color: var(--ink); border: 1.5px solid var(--line); border-radius: 14px; padding: 0 10px; }
+.words button.pick { background: var(--cleared); border-color: var(--ink-soft); }
+.also { font-family: var(--serif); font-style: italic; color: var(--ink-soft); min-height: 1.4em; margin: 0; }
+.own { display: flex; gap: 8px; width: 100%; }
+.own input { flex: 1; min-height: 52px; border-radius: 14px; border: 1.5px solid var(--line); background: var(--card); padding: 0 14px; font: inherit; color: var(--ink); }
+.prog { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-soft); margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.chips span { padding: 6px 14px; border-radius: 999px; background: var(--blossom); font-family: var(--serif); font-style: italic; }

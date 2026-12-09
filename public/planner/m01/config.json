@@ -1,0 +1,31 @@
+{
+  "title": "Breathing orb",
+  "titleHtml": "Breathing <em>orb</em>",
+  "month": 1,
+  "theme": {
+    "ground": "#DCE8F2",
+    "ink": "#233A50",
+    "accent": "#7FA8D1",
+    "soft": "#F1F6FB"
+  },
+  "intro": "Five slow breaths, at your own pace.",
+  "instructionText": "Press and hold to breathe in. Let go to breathe out.",
+  "inhaleSeconds": 4,
+  "exhaleSeconds": 6,
+  "totalBreaths": 5,
+  "orbColourStart": "#FFFFFF",
+  "orbColourEnd": "#7FA8D1",
+  "showRing": true,
+  "autoModeButton": true,
+  "autoModeLabel": "Guide me instead",
+  "labels": {
+    "breatheIn": "Breathe in",
+    "breatheOut": "Breathe out",
+    "holdGently": "Hold gently",
+    "ready": "Press and hold"
+  },
+  "soundDefault": false,
+  "endMessage": "Nicely done. Notice how your shoulders feel.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

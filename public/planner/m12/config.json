@@ -1,0 +1,86 @@
+{
+  "title": "Daily dice",
+  "titleHtml": "Daily <em>dice</em>",
+  "month": 12,
+  "section": "Creative and surprise",
+  "theme": {
+    "ground": "#22304A",
+    "ink": "#F6EEDD",
+    "accent": "#E8C47E",
+    "soft": "#2E3E5C"
+  },
+  "intro": "Roll for one tiny thing to try today.",
+  "tapText": "Tap the dice to roll.",
+  "diceLabel": "Dice. Tap to roll.",
+  "landedText": "You rolled {n}: {category}.",
+  "rollAgainLabel": "Roll again",
+  "tryLabel": "I will try this",
+  "categories": [
+    {
+      "name": "Move",
+      "colour": "#7FA9B8",
+      "actions": [
+        "Stretch both arms up high and take one slow breath.",
+        "Walk to a window and look outside for a full minute.",
+        "Roll your shoulders back 5 times.",
+        "Stand up and shake out your hands for 10 seconds."
+      ]
+    },
+    {
+      "name": "Kind",
+      "colour": "#E7A9A0",
+      "actions": [
+        "Say thank you to someone today.",
+        "Send someone a kind message.",
+        "Give a smile to someone you pass today.",
+        "Say one kind thing to yourself, out loud or in your head."
+      ]
+    },
+    {
+      "name": "Notice",
+      "colour": "#9DB89A",
+      "actions": [
+        "Name 3 things you can hear right now.",
+        "Find something blue near you.",
+        "Notice how your feet feel on the floor.",
+        "Drink a glass of water slowly."
+      ]
+    },
+    {
+      "name": "Rest",
+      "colour": "#B8A9D3",
+      "actions": [
+        "Close your eyes for 30 seconds.",
+        "Put your phone down for 10 minutes.",
+        "Sit in your favourite spot for a few minutes with nothing to do.",
+        "Go to bed 15 minutes earlier tonight."
+      ]
+    },
+    {
+      "name": "Make",
+      "colour": "#E9B872",
+      "actions": [
+        "Doodle for 2 minutes with no plan.",
+        "Write down 3 things that went okay today.",
+        "Hum or sing a few lines of a song you like.",
+        "Rearrange one small corner of your space."
+      ]
+    },
+    {
+      "name": "Connect",
+      "colour": "#5E9C9C",
+      "actions": [
+        "Message someone you have not spoken to in a while.",
+        "Ask someone how their day really was.",
+        "Share a funny moment with a friend.",
+        "Have a beverage with someone."
+      ]
+    }
+  ],
+  "rollSeconds": 0.7,
+  "soundDefault": false,
+  "confettiCount": 20,
+  "endMessage": "Small things add up. Come back to this one any time.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

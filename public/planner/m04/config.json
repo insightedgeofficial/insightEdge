@@ -1,0 +1,52 @@
+{
+  "title": "Shake it out",
+  "titleHtml": "Shake it <em>out</em>",
+  "month": 4,
+  "theme": {
+    "ground": "#F6D8D1",
+    "ink": "#4A2A28",
+    "accent": "#DD7E6C",
+    "soft": "#FCEFEB"
+  },
+  "intro": "Ten seconds of shaking, ten seconds of stillness.",
+  "instructionText": "Shake out your tension for 10 seconds.",
+  "phoneButton": "Shake my phone",
+  "handsButton": "I will shake my hands instead",
+  "holdNote": "Hold your phone firmly.",
+  "permissionText": "This uses your phone's motion sensor. Nothing is recorded or saved.",
+  "permissionGo": "Okay, start",
+  "fallbackText": "No problem, you can shake your hands instead. Tap the circle along with them if you like.",
+  "handsText": "Shake your hands. Watch what wiggles out. Tap the circle for more.",
+  "shakeSeconds": 10,
+  "stillSeconds": 10,
+  "sensitivity": 1.0,
+  "countdownSeconds": 3,
+  "goText": "Shake!",
+  "maxCritters": 26,
+  "autoBurstMs": 420,
+  "critterTypes": [
+    "blob",
+    "bean",
+    "star",
+    "worm"
+  ],
+  "critterColours": [
+    "#DD7E6C",
+    "#F2B8A8",
+    "#F6D8A0",
+    "#E9A3B4",
+    "#A9C7E6",
+    "#BFD6A6",
+    "#C9B8DE"
+  ],
+  "stillPrompts": [
+    "Now stop.",
+    "Stand still.",
+    "Notice your hands.",
+    "Warm? Tingly? Heavy? Just notice."
+  ],
+  "handsOnlyDefault": false,
+  "endMessage": "That is a good way to let some tension go.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

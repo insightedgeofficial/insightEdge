@@ -1,0 +1,81 @@
+{
+  "title": "Do the silly move",
+  "titleHtml": "Do the <em>silly</em> move",
+  "month": 11,
+  "theme": {
+    "ground": "#FADBC0",
+    "ink": "#4A3020",
+    "accent": "#EE8F4E",
+    "soft": "#FDF0E4"
+  },
+  "intro": "Five quick silly moves. Nobody is watching.",
+  "spaceNote": "Do this where you have a little space.",
+  "sittingLabel": "I am sitting",
+  "readyText": "Ready?",
+  "nextText": "Next: {move}",
+  "moves": [
+    {
+      "pose": "chicken",
+      "name": "Chicken wings",
+      "instruction": "Flap your elbows and bob your head.",
+      "seatedName": "Chicken wings",
+      "seated": "Flap your elbows and bob your head. Chair version, same chicken."
+    },
+    {
+      "pose": "robot",
+      "name": "Robot arms",
+      "instruction": "Move your arms in stiff little squares.",
+      "seatedName": "Robot arms",
+      "seated": "Move your arms in stiff little squares. Keep your back straight like a robot."
+    },
+    {
+      "pose": "disco",
+      "name": "Disco point",
+      "instruction": "Point one finger up, then across, to a beat in your head.",
+      "seatedName": "Disco point",
+      "seated": "Point up to the ceiling, then down across your body. Repeat to a beat in your head."
+    },
+    {
+      "pose": "worm",
+      "name": "Wiggle worm",
+      "instruction": "Wiggle your whole body from the shoulders down.",
+      "seatedName": "Shoulder shimmy",
+      "seated": "Shimmy your shoulders forward and back. Let your head go along for the ride."
+    },
+    {
+      "pose": "run",
+      "name": "Slow motion run",
+      "instruction": "Run on the spot, but in slow motion.",
+      "seatedName": "Chair run",
+      "seated": "Pump your arms slowly and lift one knee, then the other."
+    },
+    {
+      "pose": "starfish",
+      "name": "Starfish",
+      "instruction": "Stretch your arms and legs out wide, then back in.",
+      "seatedName": "Chair starfish",
+      "seated": "Stretch your arms wide and your legs out in front. Then curl back in."
+    },
+    {
+      "pose": "tree",
+      "name": "Tree in the wind",
+      "instruction": "Stand tall and sway your arms from side to side.",
+      "seatedName": "Tree in the wind",
+      "seated": "Lift both arms up and sway slowly from side to side."
+    },
+    {
+      "pose": "walk",
+      "name": "Silly walk",
+      "instruction": "Walk across the room in the silliest way you can.",
+      "seatedName": "Toe tap dance",
+      "seated": "Tap your toes, then your heels, in any silly pattern you like."
+    }
+  ],
+  "movesPerRound": 5,
+  "secondsPerMove": 10,
+  "readySeconds": 2,
+  "soundDefault": false,
+  "endMessage": "Feeling a little lighter? Silly counts.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

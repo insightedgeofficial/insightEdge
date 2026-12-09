@@ -1,0 +1,8 @@
+.candles { width: 100%; max-width: 360px; }
+.candles svg { width: 100%; display: block; overflow: visible; }
+.flame { transform-box: fill-box; transform-origin: 50% 100%; transition: opacity 600ms var(--ease); }
+.choice { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+.holdbtn { width: 100%; min-height: 72px; touch-action: none; user-select: none; -webkit-user-select: none; }
+.meter { width: 70%; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 14%, transparent); overflow: hidden; }
+.meter i { display: block; height: 100%; width: 0; background: var(--accent); border-radius: 3px; transition: width 120ms linear; }
+.instr { color: var(--ink); font-family: var(--serif); font-style: italic; text-align: center; margin: 0; }

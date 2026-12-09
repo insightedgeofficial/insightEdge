@@ -1,0 +1,112 @@
+{
+  "title": "Colour splash",
+  "titleHtml": "Colour <em>splash</em>",
+  "month": 3,
+  "theme": {
+    "ground": "#FBF4EA",
+    "ink": "#3B3330",
+    "accent": "#E3907F",
+    "soft": "#FFFDF9"
+  },
+  "intro": "No rules. Just tap and make a happy mess.",
+  "emptyText": "Tap anywhere to splash.",
+  "colourSets": [
+    {
+      "name": "Sorbet",
+      "colours": [
+        "#E9A9A0",
+        "#F2D58E",
+        "#A9CBD8",
+        "#BFD6A6",
+        "#C9B8DE",
+        "#F0B694"
+      ]
+    },
+    {
+      "name": "Ocean",
+      "colours": [
+        "#7FB3C8",
+        "#A7D3D0",
+        "#5E8FB0",
+        "#C7E2EC",
+        "#8AA6D6",
+        "#B9D9C9"
+      ]
+    },
+    {
+      "name": "Garden",
+      "colours": [
+        "#9DBF8E",
+        "#E8C46C",
+        "#E79A8C",
+        "#C5D9A0",
+        "#F1D9A8",
+        "#8DB7A0"
+      ]
+    },
+    {
+      "name": "Sunset",
+      "colours": [
+        "#F2A77F",
+        "#F5CD7A",
+        "#E98C8C",
+        "#D99AB8",
+        "#F7DDB0",
+        "#B990C9"
+      ]
+    },
+    {
+      "name": "Berry",
+      "colours": [
+        "#C76B8A",
+        "#E3A1BD",
+        "#8E6BAF",
+        "#F0C3CF",
+        "#B98AC9",
+        "#E68E9A"
+      ]
+    },
+    {
+      "name": "Ink wash",
+      "colours": [
+        "#6F7C91",
+        "#A3AEBE",
+        "#C9CFD9",
+        "#8D8A9E",
+        "#D6D0C8",
+        "#545E70"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "id": "splash",
+      "label": "Splash"
+    },
+    {
+      "id": "watercolour",
+      "label": "Watercolour"
+    },
+    {
+      "id": "chalk",
+      "label": "Chalk"
+    },
+    {
+      "id": "dots",
+      "label": "Dots"
+    }
+  ],
+  "defaultColourSet": 0,
+  "defaultTexture": "splash",
+  "splatMinSize": 40,
+  "splatMaxSize": 110,
+  "maxSplats": 200,
+  "splashOpacity": 0.6,
+  "autoEndSeconds": 90,
+  "allowSave": true,
+  "saveLabel": "Save picture",
+  "soundDefault": false,
+  "endMessage": "Look at what you made.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

@@ -1,0 +1,19 @@
+.xw { display: grid; gap: 4px; width: min(100%, 36svh, 300px); }
+.xw .cell { position: relative; aspect-ratio: 1; border-radius: 8px; border: 1.5px solid var(--line); background: var(--card); font-family: var(--serif); font-size: 24px; color: var(--ink); display: grid; place-items: center; padding: 0; min-height: 0; transition: background 300ms; }
+.xw .cell.block { background: color-mix(in srgb, var(--accent) 40%, transparent); border-color: transparent; opacity: 1; pointer-events: none; }
+.xw .cell.word { background: var(--tint); }
+.xw .cell.sel { background: var(--cleared); border: 2px solid var(--ink-soft); }
+.xw .cell.look { border: 2px solid var(--gold); }
+.xw .cell.glow { background: var(--tint-strong); transition: background 900ms; }
+.xw .num { position: absolute; top: 3px; left: 5px; font-family: var(--sans); font-size: 11px; color: var(--ink-soft); }
+.clue { width: 100%; min-height: 52px; font-size: 16px; display: flex; align-items: center; gap: 10px; padding: 10px 14px; }
+.clue b { font-weight: 400; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
+.clue span { font-family: var(--serif); font-style: italic; }
+.kb { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+.kb .r { display: flex; gap: 4px; justify-content: center; }
+.kb button { flex: 1; min-width: 0; min-height: 46px; padding: 0; border-radius: 10px; background: var(--card); color: var(--ink); border: 1px solid var(--line); font-size: 17px; }
+.kb button.wide { flex: 1.6; }
+.tools { display: flex; gap: 8px; width: 100%; }
+.tools button { flex: 1; }
+.almost { color: var(--ink); font-family: var(--serif); font-style: italic; text-align: center; margin: 0; min-height: 1.4em; }
+.area.xw-area { gap: 10px; }

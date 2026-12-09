@@ -1,0 +1,144 @@
+{
+  "title": "Mini crossword",
+  "titleHtml": "Mini <em>crossword</em>",
+  "month": 2,
+  "theme": {
+    "ground": "#F6EBC8",
+    "ink": "#3A3224",
+    "accent": "#D9A93F",
+    "soft": "#FCF7E6"
+  },
+  "intro": "Six small words about feeling good. No timer.",
+  "puzzles": [
+    {
+      "name": "Feeling good",
+      "grid": [
+        "HEART",
+        "O#L#R",
+        "PRIDE",
+        "E#V#A",
+        "SWEET"
+      ],
+      "clues": {
+        "across": [
+          {
+            "number": 1,
+            "clue": "It beats faster when you feel excited"
+          },
+          {
+            "number": 4,
+            "clue": "The good feeling after you did something well"
+          },
+          {
+            "number": 5,
+            "clue": "Kind and gentle, like a small treat"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "Good things you wish for"
+          },
+          {
+            "number": 2,
+            "clue": "Full of life and energy"
+          },
+          {
+            "number": 3,
+            "clue": "A little something nice you give yourself"
+          }
+        ]
+      },
+      "endMessage": "All filled in. Hopes, pride and a little treat. Nice work."
+    },
+    {
+      "name": "Your voice",
+      "grid": [
+        "HAVEN",
+        "U#O#E",
+        "RAISE",
+        "T#C#D",
+        "SEEKS"
+      ],
+      "clues": {
+        "across": [
+          {
+            "number": 1,
+            "clue": "A safe, calm place to go to"
+          },
+          {
+            "number": 4,
+            "clue": "To ___ your hand, or a worry, and ask for help"
+          },
+          {
+            "number": 5,
+            "clue": "Looks for, like someone who ___ comfort"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "What a harsh word does, even when it was not meant"
+          },
+          {
+            "number": 2,
+            "clue": "Yours matters, so use it"
+          },
+          {
+            "number": 3,
+            "clue": "Rest, food, care: things we all have, and it is okay to ask for them"
+          }
+        ]
+      },
+      "endMessage": "All filled in. A safe haven, your voice and your needs. All of them matter."
+    },
+    {
+      "name": "Kind to yourself",
+      "grid": [
+        "TALKS",
+        "H#E#T",
+        "AWARE",
+        "N#R#P",
+        "KINDS"
+      ],
+      "clues": {
+        "across": [
+          {
+            "number": 1,
+            "clue": "Long, honest ___ with a friend can lighten a heavy day"
+          },
+          {
+            "number": 4,
+            "clue": "Noticing what you feel, right as you feel it"
+          },
+          {
+            "number": 5,
+            "clue": "All ___ of feelings are welcome here"
+          }
+        ],
+        "down": [
+          {
+            "number": 1,
+            "clue": "Say ___ you, to someone else or to yourself"
+          },
+          {
+            "number": 2,
+            "clue": "Mistakes help us ___ and grow"
+          },
+          {
+            "number": 3,
+            "clue": "Small ___ still count"
+          }
+        ]
+      },
+      "endMessage": "All filled in. Honest talks, small steps and a thank you. Nice work."
+    }
+  ],
+  "hintsEnabled": true,
+  "almostMessage": "Almost there. A few squares may want another look.",
+  "startHint": "Tap a square to begin.",
+  "endMessage": "All filled in. Hopes, pride and a little treat. Nice work.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner",
+  "anotherLabel": "Another puzzle"
+}

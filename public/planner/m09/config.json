@@ -1,0 +1,35 @@
+{
+  "title": "One-finger maze",
+  "titleHtml": "One-finger <em>maze</em>",
+  "month": 9,
+  "theme": {
+    "ground": "#E0E1F5",
+    "ink": "#2B2F55",
+    "accent": "#8389D6",
+    "soft": "#F3F3FC"
+  },
+  "intro": "No timer, no walls that stop the game. Go slowly.",
+  "instructionText": "Trace a path from the seed to the blossom.",
+  "sizes": [
+    [
+      5,
+      7
+    ],
+    [
+      7,
+      10
+    ],
+    [
+      9,
+      12
+    ]
+  ],
+  "seed": "insightedge",
+  "showWayAfterSeconds": 20,
+  "showWayLabel": "Show the way",
+  "anotherLabel": "Another maze",
+  "trailColour": "#B5B9EC",
+  "endMessage": "You found your way. Slowly is fine.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}

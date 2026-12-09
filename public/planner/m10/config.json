@@ -1,0 +1,61 @@
+{
+  "title": "Sand garden",
+  "titleHtml": "Sand <em>garden</em>",
+  "month": 10,
+  "theme": {
+    "ground": "#EEE2CA",
+    "ink": "#4A3F33",
+    "accent": "#B0905F",
+    "soft": "#F8F1E3"
+  },
+  "intro": "Rake slow lines, dig, build a little castle. Go slow enough to hear the sand. There is nothing to finish.",
+  "sandColour": "#E2D0AE",
+  "stoneColours": [
+    "#A9ABA6",
+    "#9C9A93",
+    "#B5B0A6"
+  ],
+  "tineCountRake": 4,
+  "tineCountFine": 7,
+  "tineGapRake": 11,
+  "tineGapFine": 6,
+  "maxStones": 5,
+  "prompts": [
+    "Pull the rake slowly, top to bottom.",
+    "Turn out a bucket tower, then scoop a moat around it.",
+    "Circle a stone with your finger.",
+    "Go slow enough to hear the sand.",
+    "Put the umbrella somewhere shady.",
+    "Drag a stone somewhere new.",
+    "Smooth it all away, and start again."
+  ],
+  "promptSeconds": 20,
+  "finishAfterSeconds": 30,
+  "finishLabel": "Finish",
+  "addStoneHint": "Tap where the new stone should go.",
+  "soundDefault": true,
+  "endMessage": "The sand settles. So can you.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner",
+  "fingerLabel": "Finger",
+  "smoothLabel": "Smooth the sand",
+  "scoopLabel": "Scoop",
+  "bucketLabel": "Bucket",
+  "umbrellaLabel": "Umbrella",
+  "shellLabel": "Shell",
+  "starfishLabel": "Starfish",
+  "flagLabel": "Flag",
+  "bucketHint": "Tap the sand to turn out a tower.",
+  "scoopHint": "Drag to dig. Go over a spot again to dig deeper.",
+  "placeHint": "Tap where it should go.",
+  "fullText": "That is all of those. Drag one to move it.",
+  "umbrellaColours": [
+    "#E9896B",
+    "#F7EEDF"
+  ],
+  "bucketSize": 24,
+  "maxUmbrellas": 2,
+  "maxShells": 8,
+  "maxStarfish": 5,
+  "maxFlags": 6
+}

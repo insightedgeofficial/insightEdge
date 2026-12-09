@@ -1,0 +1,165 @@
+{
+  "title": "Find the hidden objects",
+  "titleHtml": "Find the <em>hidden</em> objects",
+  "month": 5,
+  "theme": {
+    "ground": "#EFE4D3",
+    "ink": "#46382C",
+    "accent": "#C4855C",
+    "soft": "#F8F2E9"
+  },
+  "intro": "Five small things are tucked into each room. Take your time.",
+  "scenes": [
+    {
+      "name": "Reading corner",
+      "objects": [
+        {
+          "name": "key",
+          "label": "Key",
+          "x": 19,
+          "y": 31,
+          "size": 22,
+          "colour": "#D3A84E"
+        },
+        {
+          "name": "leaf",
+          "label": "Leaf",
+          "x": 16,
+          "y": 83,
+          "size": 22,
+          "colour": "#5C8F50"
+        },
+        {
+          "name": "star",
+          "label": "Star",
+          "x": 40,
+          "y": 89,
+          "size": 18,
+          "colour": "#D9A441"
+        },
+        {
+          "name": "teacup",
+          "label": "Teacup",
+          "x": 63,
+          "y": 39,
+          "size": 20,
+          "colour": "#EFE6D6"
+        },
+        {
+          "name": "button",
+          "label": "Button",
+          "x": 53,
+          "y": 62,
+          "size": 16,
+          "colour": "#B98325"
+        }
+      ],
+      "art": "reading",
+      "label": "A cosy reading corner by a window"
+    },
+    {
+      "name": "Kitchen",
+      "art": "kitchen",
+      "label": "A sunny kitchen with a stove, shelves and a window",
+      "objects": [
+        {
+          "name": "spoon",
+          "label": "Spoon",
+          "x": 60,
+          "y": 74,
+          "size": 18,
+          "colour": "#C9D0D5"
+        },
+        {
+          "name": "chilli",
+          "label": "Chilli",
+          "x": 92,
+          "y": 29,
+          "size": 16,
+          "colour": "#C8402E"
+        },
+        {
+          "name": "coin",
+          "label": "Coin",
+          "x": 52,
+          "y": 17,
+          "size": 12,
+          "colour": "#D9A441"
+        },
+        {
+          "name": "pencil",
+          "label": "Pencil",
+          "x": 46,
+          "y": 55,
+          "size": 18,
+          "colour": "#E2B33F"
+        },
+        {
+          "name": "heart",
+          "label": "Heart",
+          "x": 30,
+          "y": 95,
+          "size": 16,
+          "colour": "#D9645B"
+        }
+      ],
+      "endMessage": "All five, found in the kitchen. Nicely spotted."
+    },
+    {
+      "name": "Balcony",
+      "art": "balcony",
+      "label": "A balcony at dusk with lights, plants and a cane chair",
+      "objects": [
+        {
+          "name": "bangle",
+          "label": "Bangle",
+          "x": 62,
+          "y": 73,
+          "size": 15,
+          "colour": "#6E94BF"
+        },
+        {
+          "name": "feather",
+          "label": "Feather",
+          "x": 52,
+          "y": 90,
+          "size": 18,
+          "colour": "#EADBC8"
+        },
+        {
+          "name": "butterfly",
+          "label": "Butterfly",
+          "x": 10,
+          "y": 79,
+          "size": 16,
+          "colour": "#F2A33A"
+        },
+        {
+          "name": "clothespin",
+          "label": "Clothes peg",
+          "x": 47,
+          "y": 34,
+          "size": 14,
+          "colour": "#E59AA0"
+        },
+        {
+          "name": "flower",
+          "label": "Flower",
+          "x": 40,
+          "y": 93,
+          "size": 16,
+          "colour": "#D9645B"
+        }
+      ],
+      "endMessage": "All five, found on the balcony. Your eyes did that."
+    }
+  ],
+  "hintAfterSeconds": 30,
+  "hintRadius": 80,
+  "hintLabel": "Need a hint?",
+  "zoomNote": "Pinch to zoom, drag to look around.",
+  "endMessage": "You noticed all five. Your eyes did that.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner",
+  "anotherLabel": "Another room"
+}

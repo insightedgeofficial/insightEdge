@@ -1,0 +1,35 @@
+{
+  "title": "Candle blow",
+  "titleHtml": "Candle <em>blow</em>",
+  "month": 6,
+  "theme": {
+    "ground": "#2D2840",
+    "ink": "#F2E8D8",
+    "accent": "#F1C27D",
+    "soft": "#3A3452"
+  },
+  "intro": "Three slow out-breaths, three little flames.",
+  "instructionText": "Breathe in slowly. Then blow out gently, as if cooling soup.",
+  "micButton": "Use my microphone",
+  "micExplain": "This listens for your breath only. Nothing is recorded or saved.",
+  "micGo": "Okay, listen",
+  "noMicButton": "I would rather not use the microphone",
+  "fallbackText": "No problem, you can press and hold instead.",
+  "micBlockedText": "This page can't hear the microphone here. Hold the button and blow along with it, slow and steady.",
+  "holdText": "Hold the button and blow out slowly, as if cooling soup.",
+  "listeningText": "Getting used to the room. Stay quiet for a moment.",
+  "holdButton": "Press and hold to blow",
+  "candleCount": 3,
+  "blowSecondsToOut": 3,
+  "holdSecondsToOut": 4,
+  "sensitivity": 1.0,
+  "backgroundColour": "#2D2840",
+  "candleColours": [
+    "#F2E8D8",
+    "#E9C7D3",
+    "#CFC6EA"
+  ],
+  "endMessage": "Three slow breaths. See how long that last one was.",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours, India).",
+  "footerText": "From your wellbeing planner"
+}
