@@ -170,8 +170,12 @@
       },
       {
         "name": "Sanjivini Society for Mental Health",
-        "what": "Counselling NGO.",
-        "map": "Sanjivini Society for Mental Health Delhi"
+        "what": "Free counselling for adults. Monday to Friday, 10am to 7:30pm.",
+        "map": "Sanjivini Society for Mental Health Delhi",
+        "phones": [
+          "98713 46488",
+          "011-4076 9002"
+        ]
       }
     ],
     "Goa": [
@@ -269,8 +273,11 @@
       },
       {
         "name": "Maithri, Kochi",
-        "what": "Emotional support and suicide prevention NGO.",
-        "map": "Maithri Kochi"
+        "what": "Free emotional support, English and Malayalam. Daily, 10am to 7pm.",
+        "map": "Maithri Kochi",
+        "phones": [
+          "0484-254 0530"
+        ]
       }
     ],
     "Ladakh": [
@@ -316,8 +323,12 @@
       },
       {
         "name": "Connecting Trust, Pune",
-        "what": "Emotional support and suicide prevention NGO.",
-        "map": "Connecting Trust Pune"
+        "what": "Free emotional support, Hindi, English and Marathi. Daily, noon to 8pm.",
+        "map": "Connecting Trust Pune",
+        "phones": [
+          "99220 01122",
+          "99220 04305"
+        ]
       }
     ],
     "Manipur": [
@@ -424,8 +435,12 @@
       },
       {
         "name": "Roshni, Secunderabad",
-        "what": "Emotional support and suicide prevention NGO.",
-        "map": "Roshni Trust Secunderabad"
+        "what": "Free emotional support, Telugu, English and Hindi. Monday to Saturday, 11am to 9pm.",
+        "map": "Roshni Trust Secunderabad",
+        "phones": [
+          "040-6620 2000",
+          "040-6620 2001"
+        ]
       }
     ],
     "Tripura": [
@@ -482,8 +497,12 @@
       },
       {
         "name": "Lifeline Foundation, Kolkata",
-        "what": "Emotional support and suicide prevention NGO.",
-        "map": "Lifeline Foundation Kolkata"
+        "what": "Free, confidential emotional support. Daily, 10am to midnight.",
+        "map": "Lifeline Foundation Kolkata",
+        "phones": [
+          "+91 91639 40404",
+          "+91 90880 30303"
+        ]
       }
     ]
   },
