@@ -9,7 +9,8 @@ const nextConfig: NextConfig = {
       destination: `/planner/m${String(i + 1).padStart(2, '0')}/index.html`,
       permanent: false,
     }));
-    return [...months, {source: '/planner', destination: '/planner/index.html', permanent: false}];
+    return [...months, {source: '/planner', destination: '/planner/index.html', permanent: false},
+      {source: '/support', destination: '/planner/support/index.html', permanent: false}];
   },
   typescript: {
     ignoreBuildErrors: true,

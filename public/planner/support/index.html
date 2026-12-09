@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support near you · InsightEdge</title>
+<link rel="icon" href="../shared/brand/Icon.svg">
+<link rel="stylesheet" href="../shared/tokens.css">
+<style>
+  /* Words and numbers live in config.json. Colours: Morning Quiet ground, Sage Mist cards, Still Ground ink, Felt for labels. */
+  :root { --ground: #FCF3E3; --ink: #183D2C; --accent: #9D5060; --soft: #FFFBF4; --sage: #E3EED0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--grain), var(--ground); color: var(--ink); font: 400 16px/1.5 var(--sans); -webkit-text-size-adjust: 100%; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 28px 20px 40px; }
+  .label { font: 400 12px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 10px; }
+  h1 { font: 300 36px/1.1 var(--serif); margin: 0 0 12px; }
+  h1 em { font-style: italic; }
+  .intro { font: 300 italic 18px/1.45 var(--serif); margin: 0 0 22px; color: color-mix(in srgb, var(--ink) 85%, var(--ground)); }
+  h2 { font: 400 12px/1.2 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 28px 0 10px; }
+  .card { background: var(--soft); border: 1.5px solid color-mix(in srgb, var(--ink) 14%, transparent); border-radius: 18px; padding: 14px 16px; margin: 0 0 10px; }
+  .urgent .card { background: var(--sage); border-color: color-mix(in srgb, var(--ink) 22%, transparent); }
+  .name { font: 300 21px/1.2 var(--serif); margin: 0 0 4px; }
+  .what { margin: 0; font-size: 15px; color: color-mix(in srgb, var(--ink) 78%, var(--ground)); }
+  .phones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .phones a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px; border-radius: 999px; background: var(--ink); color: var(--ground); text-decoration: none; font: 400 16px/1 var(--sans); letter-spacing: .02em; }
+  .phones a svg { width: 16px; height: 16px; flex: none; }
+  .urgent .phones a { font-size: 20px; padding: 10px 22px; }
+  .near { display: grid; gap: 8px; margin-top: 10px; }
+  .near a, .maplink { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 48px; padding: 10px 16px; border-radius: 14px; border: 1.5px solid var(--ink); color: var(--ink); text-decoration: none; font: 400 16px/1.2 var(--sans); background: transparent; }
+  .maplink { display: inline-flex; min-height: 40px; padding: 8px 14px; border-radius: 999px; font-size: 14px; margin-top: 10px; }
+  .near a svg, .maplink svg { width: 18px; height: 18px; flex: none; }
+  .pick { position: relative; margin: 0 0 10px; }
+  .pick select { width: 100%; appearance: none; -webkit-appearance: none; min-height: 52px; padding: 12px 44px 12px 16px; border-radius: 14px; border: 1.5px solid var(--ink); background: var(--soft); color: var(--ink); font: 400 17px/1.2 var(--sans); }
+  .pick::after { content: ""; position: absolute; right: 18px; top: 50%; width: 9px; height: 9px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+  .fallback { font-size: 15px; margin: 0; }
+  .checked { margin: 30px 0 0; padding: 14px 16px; border: 1.5px dashed color-mix(in srgb, var(--ink) 20%, transparent); border-radius: 18px; font-size: 14px; }
+  .checked b { font-weight: 400; display: block; margin-bottom: 2px; }
+  footer { display: flex; justify-content: space-between; align-items: center; margin-top: 30px; padding-top: 16px; border-top: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); font-size: 13px; color: color-mix(in srgb, var(--ink) 70%, var(--ground)); }
+  .brandmark { display: inline-block; width: 100px; height: 40px; background: var(--ink); -webkit-mask: url("../shared/brand/HorizontalLockup.svg") center / contain no-repeat; mask: url("../shared/brand/HorizontalLockup.svg") center / contain no-repeat; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="label">Wellbeing planner</p>
+  <h1 id="title"></h1>
+  <p class="intro" id="intro"></p>
+  <main id="list"></main>
+  <p class="checked"><b id="checked"></b><span id="checkedNote"></span></p>
+  <footer><span id="footer"></span><span class="brandmark" role="img" aria-label="InsightEdge"></span></footer>
+</div>
+<script>
+(function () {
+  var PHONE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg>';
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  var PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>';
+  function maps(q) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q); }
+  function card(it, mapLabel) {
+    var c = el("div", "card"); c.append(el("p", "name", it.name), el("p", "what", it.what));
+    if (it.phones && it.phones.length) {
+      var row = el("div", "phones");
+      it.phones.forEach(function (p) { var a = el("a"); a.href = "tel:" + p.replace(/[^\d+]/g, ""); a.innerHTML = PHONE; a.append(p); a.setAttribute("aria-label", "Call " + it.name + " on " + p); row.append(a); });
+      c.append(row);
+    }
+    if (it.map) { var m = el("a", "maplink"); m.href = maps(it.map); m.target = "_blank"; m.rel = "noopener"; m.innerHTML = PIN; m.append(mapLabel); c.append(m); }
+    return c;
+  }
+  function section(s, mapLabel) {
+    var sec = el("section", s.urgent ? "urgent" : ""); sec.append(el("h2", null, s.name));
+    s.items.forEach(function (it) { sec.append(card(it, mapLabel)); });
+    return sec;
+  }
+  fetch("config.json").then(function (r) { return r.json(); }).then(function (c) {
+    var t = c.title.split(","), h = document.getElementById("title");
+    h.append(t[0] + (t[1] ? "," : "")); if (t[1]) h.append(el("em", null, t[1]));
+    document.getElementById("intro").textContent = c.intro;
+    document.getElementById("checked").textContent = c.checked;
+    document.getElementById("checkedNote").textContent = c.checkedNote;
+    document.getElementById("footer").textContent = c.footer;
+    var list = document.getElementById("list");
+    /* 1. danger first */
+    list.append(section(c.sections[0], c.mapLabel));
+    /* 2. near me, works anywhere */
+    var near = el("section"); near.append(el("h2", null, c.nearMeTitle));
+    var nc = el("div", "card"); nc.append(el("p", "what", c.nearMeText));
+    var grid = el("div", "near");
+    c.nearMe.forEach(function (n) { var a = el("a"); a.href = maps(n.query); a.target = "_blank"; a.rel = "noopener"; a.append(n.label); var i = document.createElement("span"); i.innerHTML = PIN; a.append(i.firstChild); grid.append(a); });
+    nc.append(grid); near.append(nc); list.append(near);
+    /* 3. state picker */
+    var st = el("section"); st.append(el("h2", null, c.stateTitle));
+    var pick = el("label", "pick"), sel = document.createElement("select"); sel.setAttribute("aria-label", c.statePrompt);
+    var o0 = el("option", null, c.statePrompt); o0.value = ""; sel.append(o0);
+    Object.keys(c.states).sort().forEach(function (k) { var o = el("option", null, k); o.value = k; sel.append(o); });
+    sel.value = c.stateDefault || "";
+    pick.append(sel); st.append(pick);
+    var out = el("div"); st.append(out);
+    function showState() {
+      out.innerHTML = ""; if (!sel.value) return;
+      (c.states[sel.value] || []).forEach(function (it) { out.append(card(it, c.mapLabel)); });
+      var f = el("div", "card"); f.append(el("p", "fallback", c.stateFallback)); out.append(f);
+    }
+    sel.addEventListener("change", showState); showState();
+    list.append(st);
+    /* 4. the rest, national */
+    c.sections.slice(1).forEach(function (s) { list.append(section(s, c.mapLabel)); });
+  });
+})();
+</script>
+</body>
+</html>
