@@ -3,80 +3,489 @@
   "intro": "If things feel heavy, you don't have to carry them alone. Tap a number to call.",
   "checked": "Last checked: December 2026",
   "checkedNote": "Numbers and hours sometimes change. If one doesn't connect, try another on this list.",
-
   "nearMeTitle": "Find help near you",
   "nearMeText": "These open Google Maps, which uses your phone's location to show places close to you. This page never sees where you are.",
   "nearMe": [
-    { "label": "Psychiatrists near me", "query": "psychiatrist near me" },
-    { "label": "Psychologists near me", "query": "clinical psychologist near me" },
-    { "label": "Government hospitals near me", "query": "government hospital near me" }
+    {
+      "label": "Psychiatrists near me",
+      "query": "psychiatrist near me"
+    },
+    {
+      "label": "Psychologists near me",
+      "query": "clinical psychologist near me"
+    },
+    {
+      "label": "Government hospitals near me",
+      "query": "government hospital near me"
+    }
   ],
-
   "stateTitle": "Help in your state",
   "statePrompt": "Choose your state",
   "stateDefault": "",
   "stateFallback": "Tele-MANAS (14416) puts you through to your own state's team, in your language. Your government district hospital runs the District Mental Health Programme, which is free. The map buttons above show what's close to you.",
   "mapLabel": "Open in Maps",
-
   "sections": [
     {
       "name": "If you or someone is in danger right now",
       "urgent": true,
       "items": [
-        { "name": "Emergency", "what": "Police, ambulance, fire. Anywhere in India, 24/7.", "phones": ["112"] },
-        { "name": "Ambulance", "what": "24/7.", "phones": ["108"] }
+        {
+          "name": "Emergency",
+          "what": "Police, ambulance, fire. Anywhere in India, 24/7.",
+          "phones": [
+            "112"
+          ]
+        },
+        {
+          "name": "Ambulance",
+          "what": "24/7.",
+          "phones": [
+            "108"
+          ]
+        }
       ]
     },
     {
       "name": "Talk to someone, anywhere in India",
       "items": [
-        { "name": "Tele-MANAS", "what": "Government mental health helpline. 24/7, about 20 languages. Connects you to your state's team.", "phones": ["14416", "1800-891-4416"] },
-        { "name": "Vandrevala Foundation", "what": "Call, text or WhatsApp. 24/7, 11 languages.", "phones": ["+91 99996 66555"] },
-        { "name": "iCALL (TISS)", "what": "Counselling. Monday to Saturday, 8am to 9pm.", "phones": ["91529 87821"] },
-        { "name": "AASRA", "what": "24/7, English and Hindi.", "phones": ["022-2754 6669"] }
+        {
+          "name": "Tele-MANAS",
+          "what": "Government mental health helpline. 24/7, about 20 languages. Connects you to your state's team.",
+          "phones": [
+            "14416",
+            "1800-891-4416"
+          ]
+        },
+        {
+          "name": "Vandrevala Foundation",
+          "what": "Call, text or WhatsApp. 24/7, 11 languages.",
+          "phones": [
+            "+91 99996 66555"
+          ]
+        },
+        {
+          "name": "iCALL (TISS)",
+          "what": "Counselling. Monday to Saturday, 8am to 9pm.",
+          "phones": [
+            "91529 87821"
+          ]
+        },
+        {
+          "name": "AASRA",
+          "what": "24/7, English and Hindi.",
+          "phones": [
+            "022-2754 6669"
+          ]
+        }
       ]
     },
     {
       "name": "For specific situations",
       "items": [
-        { "name": "Women's helpline", "what": "For women in distress or facing violence.", "phones": ["181"] },
-        { "name": "Childline", "what": "For children, or anyone worried about a child.", "phones": ["1098"] },
-        { "name": "Elderline", "what": "For older adults. 8am to 8pm.", "phones": ["14567"] }
+        {
+          "name": "Women's helpline",
+          "what": "For women in distress or facing violence.",
+          "phones": [
+            "181"
+          ]
+        },
+        {
+          "name": "Childline",
+          "what": "For children, or anyone worried about a child.",
+          "phones": [
+            "1098"
+          ]
+        },
+        {
+          "name": "Elderline",
+          "what": "For older adults. 8am to 8pm.",
+          "phones": [
+            "14567"
+          ]
+        }
       ]
     }
   ],
-
   "states": {
-    "Andaman and Nicobar Islands": [], "Andhra Pradesh": [], "Arunachal Pradesh": [],
+    "Andaman and Nicobar Islands": [
+      {
+        "name": "G.B. Pant Hospital, Port Blair",
+        "what": "Main government hospital. Ask for the psychiatry department.",
+        "map": "GB Pant Hospital Port Blair"
+      }
+    ],
+    "Andhra Pradesh": [
+      {
+        "name": "Government Hospital for Mental Care, Visakhapatnam",
+        "what": "Government mental health hospital. Chinna Waltair.",
+        "map": "Government Hospital for Mental Care Visakhapatnam"
+      }
+    ],
+    "Arunachal Pradesh": [
+      {
+        "name": "Arunachal Pradesh Mental Hospital, Midpu",
+        "what": "Government mental health hospital. Papum Pare district.",
+        "map": "Mental Hospital Midpu Arunachal Pradesh"
+      }
+    ],
     "Assam": [
-      { "name": "LGB Regional Institute of Mental Health, Tezpur", "what": "Central government mental health institute.", "map": "LGB Regional Institute of Mental Health Tezpur" }
+      {
+        "name": "LGB Regional Institute of Mental Health, Tezpur",
+        "what": "Central government mental health institute.",
+        "map": "LGB Regional Institute of Mental Health Tezpur"
+      }
     ],
-    "Bihar": [], "Chandigarh": [], "Chhattisgarh": [], "Dadra and Nagar Haveli and Daman and Diu": [],
+    "Bihar": [
+      {
+        "name": "Institute of Mental Health, Koilwar",
+        "what": "Government mental health hospital. Bhojpur district.",
+        "map": "Bihar State Institute of Mental Health Koilwar"
+      }
+    ],
+    "Chandigarh": [
+      {
+        "name": "PGIMER, Chandigarh",
+        "what": "Government medical institute. Ask for the psychiatry department.",
+        "map": "PGIMER Chandigarh Psychiatry"
+      },
+      {
+        "name": "GMCH, Sector 32",
+        "what": "Government Medical College and Hospital. Psychiatry, child and adolescent, and older adult clinics.",
+        "map": "GMCH Sector 32 Chandigarh"
+      }
+    ],
+    "Chhattisgarh": [
+      {
+        "name": "State Mental Hospital, Bilaspur",
+        "what": "Government mental health hospital.",
+        "map": "State Mental Hospital Sendri Bilaspur"
+      }
+    ],
+    "Dadra and Nagar Haveli and Daman and Diu": [],
     "Delhi": [
-      { "name": "IHBAS, Shahdara", "what": "Institute of Human Behaviour and Allied Sciences. Delhi government mental health hospital.", "map": "IHBAS Shahdara Delhi" }
+      {
+        "name": "IHBAS, Shahdara",
+        "what": "Institute of Human Behaviour and Allied Sciences. Delhi government mental health hospital.",
+        "map": "IHBAS Shahdara Delhi"
+      },
+      {
+        "name": "Sanjivini Society for Mental Health",
+        "what": "Counselling NGO.",
+        "map": "Sanjivini Society for Mental Health Delhi"
+      }
     ],
-    "Goa": [], "Gujarat": [], "Haryana": [], "Himachal Pradesh": [], "Jammu and Kashmir": [],
+    "Goa": [
+      {
+        "name": "Institute of Psychiatry and Human Behaviour, Bambolim",
+        "what": "Government mental health hospital. Next to Goa Medical College.",
+        "map": "Institute of Psychiatry and Human Behaviour Bambolim Goa"
+      }
+    ],
+    "Gujarat": [
+      {
+        "name": "Hospital for Mental Health, Ahmedabad",
+        "what": "Government mental health hospital. Shahibaug. Free care.",
+        "map": "Hospital for Mental Health Shahibaug Ahmedabad"
+      },
+      {
+        "name": "Hospital for Mental Health, Vadodara",
+        "what": "Government mental health hospital. Karelibaug.",
+        "map": "Hospital for Mental Health Karelibaug Vadodara"
+      },
+      {
+        "name": "Hospital for Mental Health, Jamnagar",
+        "what": "Government mental health hospital.",
+        "map": "Hospital for Mental Health Jamnagar"
+      },
+      {
+        "name": "Hospital for Mental Health, Bhuj",
+        "what": "Government mental health hospital.",
+        "map": "Hospital for Mental Health Bhuj"
+      }
+    ],
+    "Haryana": [
+      {
+        "name": "State Institute of Mental Health, Rohtak",
+        "what": "Government mental health hospital. At PGIMS Rohtak.",
+        "map": "State Institute of Mental Health PGIMS Rohtak"
+      }
+    ],
+    "Himachal Pradesh": [
+      {
+        "name": "Himachal Hospital of Mental Health and Rehabilitation, Shimla",
+        "what": "Government mental health hospital. Boileauganj.",
+        "map": "Himachal Hospital of Mental Health and Rehabilitation Shimla"
+      }
+    ],
+    "Jammu and Kashmir": [
+      {
+        "name": "Government Hospital for Psychiatric Diseases, Srinagar",
+        "what": "Government mental health hospital. Rainawari.",
+        "map": "Government Psychiatric Diseases Hospital Rainawari Srinagar"
+      }
+    ],
     "Jharkhand": [
-      { "name": "Central Institute of Psychiatry, Ranchi", "what": "Central government mental health hospital, Kanke Road.", "map": "Central Institute of Psychiatry Ranchi" }
+      {
+        "name": "Central Institute of Psychiatry, Ranchi",
+        "what": "Central government mental health hospital, Kanke Road.",
+        "map": "Central Institute of Psychiatry Ranchi"
+      },
+      {
+        "name": "RINPAS, Ranchi",
+        "what": "Ranchi Institute of Neuro-Psychiatry and Allied Sciences. Government hospital, Kanke.",
+        "map": "RINPAS Kanke Ranchi"
+      }
     ],
     "Karnataka": [
-      { "name": "NIMHANS, Bengaluru", "what": "National institute for mental health. 24/7 emergency.", "phones": ["080-2699 5000"], "map": "NIMHANS Bengaluru" },
-      { "name": "DIMHANS, Dharwad", "what": "Government mental health institute.", "map": "DIMHANS Dharwad" }
+      {
+        "name": "NIMHANS, Bengaluru",
+        "what": "National institute for mental health. 24/7 emergency.",
+        "phones": [
+          "080-2699 5000"
+        ],
+        "map": "NIMHANS Bengaluru"
+      },
+      {
+        "name": "DIMHANS, Dharwad",
+        "what": "Government mental health institute.",
+        "map": "DIMHANS Dharwad"
+      }
     ],
-    "Kerala": [], "Ladakh": [], "Lakshadweep": [], "Madhya Pradesh": [], "Maharashtra": [], "Manipur": [], "Meghalaya": [], "Mizoram": [], "Nagaland": [], "Odisha": [], "Puducherry": [], "Punjab": [], "Rajasthan": [], "Sikkim": [],
+    "Kerala": [
+      {
+        "name": "Mental Health Centre, Thiruvananthapuram",
+        "what": "Government mental health hospital. Oolampara.",
+        "map": "Government Mental Health Centre Peroorkada Thiruvananthapuram"
+      },
+      {
+        "name": "Mental Health Centre, Thrissur",
+        "what": "Government mental health hospital. Poothole.",
+        "map": "Government Mental Health Centre Thrissur"
+      },
+      {
+        "name": "Mental Health Centre, Kozhikode",
+        "what": "Government mental health hospital. Kuthiravattom.",
+        "map": "Government Mental Health Centre Kuthiravattam Kozhikode"
+      },
+      {
+        "name": "Maithri, Kochi",
+        "what": "Emotional support and suicide prevention NGO.",
+        "map": "Maithri Kochi"
+      }
+    ],
+    "Ladakh": [
+      {
+        "name": "SNM Hospital, Leh",
+        "what": "Main government hospital. Ask for the psychiatry department.",
+        "map": "SNM Hospital Leh"
+      }
+    ],
+    "Lakshadweep": [],
+    "Madhya Pradesh": [
+      {
+        "name": "Gwalior Manasik Arogyashala, Gwalior",
+        "what": "Government mental health hospital.",
+        "map": "Gwalior Mansik Arogyashala"
+      },
+      {
+        "name": "Mental Hospital, Indore",
+        "what": "Government mental health hospital. Banganga.",
+        "map": "Government Mental Hospital Banganga Indore"
+      }
+    ],
+    "Maharashtra": [
+      {
+        "name": "Regional Mental Hospital, Pune",
+        "what": "Government mental health hospital. Yerwada.",
+        "map": "Regional Mental Hospital Yerwada Pune"
+      },
+      {
+        "name": "Regional Mental Hospital, Thane",
+        "what": "Government mental health hospital.",
+        "map": "Regional Mental Hospital Thane"
+      },
+      {
+        "name": "Regional Mental Hospital, Nagpur",
+        "what": "Government mental health hospital.",
+        "map": "Regional Mental Hospital Nagpur"
+      },
+      {
+        "name": "Regional Mental Hospital, Ratnagiri",
+        "what": "Government mental health hospital.",
+        "map": "Regional Mental Hospital Ratnagiri"
+      },
+      {
+        "name": "Connecting Trust, Pune",
+        "what": "Emotional support and suicide prevention NGO.",
+        "map": "Connecting Trust Pune"
+      }
+    ],
+    "Manipur": [
+      {
+        "name": "RIMS, Imphal",
+        "what": "Regional Institute of Medical Sciences. Ask for the psychiatry department.",
+        "map": "RIMS Imphal Psychiatry"
+      }
+    ],
+    "Meghalaya": [
+      {
+        "name": "MIMHANS, Shillong",
+        "what": "Meghalaya Institute of Mental Health and Neurological Sciences. Government hospital, Pasteur Hills.",
+        "map": "MIMHANS Shillong"
+      }
+    ],
+    "Mizoram": [],
+    "Nagaland": [
+      {
+        "name": "State Mental Health Institute, Kohima",
+        "what": "Government mental health hospital.",
+        "map": "State Mental Health Institute Kohima"
+      }
+    ],
+    "Odisha": [
+      {
+        "name": "Mental Health Institute, Cuttack",
+        "what": "Government mental health hospital. At SCB Medical College.",
+        "map": "Mental Health Institute SCB Medical College Cuttack"
+      }
+    ],
+    "Puducherry": [
+      {
+        "name": "JIPMER, Puducherry",
+        "what": "Government medical institute. Ask for the psychiatry department.",
+        "map": "JIPMER Puducherry"
+      }
+    ],
+    "Punjab": [
+      {
+        "name": "Dr. Vidyasagar Institute of Mental Health, Amritsar",
+        "what": "Government mental health hospital.",
+        "map": "Dr Vidyasagar Institute of Mental Health Amritsar"
+      }
+    ],
+    "Rajasthan": [
+      {
+        "name": "Psychiatric Centre, Jaipur",
+        "what": "Government mental health hospital. Janta Colony.",
+        "map": "Psychiatric Centre Janta Colony Jaipur"
+      }
+    ],
+    "Sikkim": [
+      {
+        "name": "STNM Hospital, Gangtok",
+        "what": "Main government hospital. Ask for the psychiatry department.",
+        "map": "STNM Hospital Gangtok"
+      }
+    ],
     "Tamil Nadu": [
-      { "name": "SNEHA, Chennai", "what": "Suicide prevention, English and Tamil. Calls 10am to 10pm, chat 7pm to 1am. Walk in at 11 Park View Road, R.A. Puram, 10am to 8pm.", "phones": ["044-2464 0050", "044-2464 0060"] },
-      { "name": "104", "what": "Tamil Nadu health helpline, 24/7.", "phones": ["104"] },
-      { "name": "The Banyan, Chennai", "what": "If you see a homeless person who seems mentally unwell. Call or text.", "phones": ["73387 03063", "96771 21099"] },
-      { "name": "SCARF, Anna Nagar, Chennai", "what": "Mental health care. Appointments 10am to 4pm (Saturdays to 3pm).", "phones": ["044-2615 3971", "91505 87361"], "map": "SCARF India Anna Nagar Chennai" },
-      { "name": "Institute of Mental Health, Kilpauk", "what": "Government mental health hospital, Chennai. Free outpatient care.", "map": "Institute of Mental Health Kilpauk Chennai" }
+      {
+        "name": "SNEHA, Chennai",
+        "what": "Suicide prevention, English and Tamil. Calls 10am to 10pm, chat 7pm to 1am. Walk in at 11 Park View Road, R.A. Puram, 10am to 8pm.",
+        "phones": [
+          "044-2464 0050",
+          "044-2464 0060"
+        ]
+      },
+      {
+        "name": "104",
+        "what": "Tamil Nadu health helpline, 24/7.",
+        "phones": [
+          "104"
+        ]
+      },
+      {
+        "name": "The Banyan, Chennai",
+        "what": "If you see a homeless person who seems mentally unwell. Call or text.",
+        "phones": [
+          "73387 03063",
+          "96771 21099"
+        ]
+      },
+      {
+        "name": "SCARF, Anna Nagar, Chennai",
+        "what": "Mental health care. Appointments 10am to 4pm (Saturdays to 3pm).",
+        "phones": [
+          "044-2615 3971",
+          "91505 87361"
+        ],
+        "map": "SCARF India Anna Nagar Chennai"
+      },
+      {
+        "name": "Institute of Mental Health, Kilpauk",
+        "what": "Government mental health hospital, Chennai. Free outpatient care.",
+        "map": "Institute of Mental Health Kilpauk Chennai"
+      }
     ],
-    "Telangana": [], "Tripura": [], "Uttar Pradesh": [],
+    "Telangana": [
+      {
+        "name": "Institute of Mental Health, Erragadda",
+        "what": "Government mental health hospital. Hyderabad.",
+        "map": "Institute of Mental Health Erragadda Hyderabad"
+      },
+      {
+        "name": "Roshni, Secunderabad",
+        "what": "Emotional support and suicide prevention NGO.",
+        "map": "Roshni Trust Secunderabad"
+      }
+    ],
+    "Tripura": [
+      {
+        "name": "Modern Psychiatric Hospital, Agartala",
+        "what": "Government mental health hospital. Narsingarh, near the airport.",
+        "map": "Modern Psychiatric Hospital Narsingarh Agartala"
+      }
+    ],
+    "Uttar Pradesh": [
+      {
+        "name": "Institute of Mental Health and Hospital, Agra",
+        "what": "Government mental health hospital. Mathura Road.",
+        "map": "Institute of Mental Health and Hospital Agra"
+      },
+      {
+        "name": "Mental Hospital, Bareilly",
+        "what": "Government mental health hospital. Civil Lines.",
+        "map": "Mental Hospital Bareilly"
+      },
+      {
+        "name": "Mental Hospital, Varanasi",
+        "what": "Government mental health hospital. Pandeypur.",
+        "map": "Mental Hospital Pandeypur Varanasi"
+      }
+    ],
     "Uttarakhand": [
-      { "name": "State Mental Health Institute, Dehradun", "what": "Government mental health hospital.", "map": "State Mental Health Institute Dehradun" }
+      {
+        "name": "State Mental Health Institute, Dehradun",
+        "what": "Government mental health hospital.",
+        "map": "State Mental Health Institute Dehradun"
+      }
     ],
-    "West Bengal": []
+    "West Bengal": [
+      {
+        "name": "Institute of Psychiatry, Kolkata",
+        "what": "Government mental health hospital. At IPGMER and SSKM.",
+        "map": "Institute of Psychiatry IPGMER Kolkata"
+      },
+      {
+        "name": "Calcutta Pavlov Hospital, Kolkata",
+        "what": "Government mental health hospital. Gobra.",
+        "map": "Calcutta Pavlov Hospital"
+      },
+      {
+        "name": "Lumbini Park Mental Hospital, Kolkata",
+        "what": "Government mental health hospital.",
+        "map": "Lumbini Park Mental Hospital Kolkata"
+      },
+      {
+        "name": "Berhampore Mental Hospital",
+        "what": "Government mental health hospital. Murshidabad.",
+        "map": "Berhampore Mental Hospital"
+      },
+      {
+        "name": "Lifeline Foundation, Kolkata",
+        "what": "Emotional support and suicide prevention NGO.",
+        "map": "Lifeline Foundation Kolkata"
+      }
+    ]
   },
-
   "footer": "From your wellbeing planner"
 }
