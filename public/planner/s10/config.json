@@ -1,0 +1,39 @@
+{
+  "title": "Month-end note",
+  "titleHtml": "Month-end <em>note</em>",
+  "month": 10,
+  "monthLabel": "End of month {n}",
+  "theme": {
+    "ground": "#EEE2CA",
+    "ink": "#4A3F33",
+    "accent": "#B0905F",
+    "soft": "#F8F1E3"
+  },
+  "intro": "A small note to close the month. Scratch to see it.",
+  "scratchText": "Scratch here",
+  "revealLabel": "Reveal",
+  "anotherLabel": "",
+  "messages": [
+    "You don't have to earn rest. Not even in festival season."
+  ],
+  "revealPercent": 55,
+  "brushSize": 28,
+  "foilColours": [
+    "#B0905F",
+    "#D4C2A7",
+    "#9B7F54"
+  ],
+  "foilInk": "#4F412B",
+  "confettiColours": [
+    "#B0905F",
+    "#D8C8AF",
+    "#E9A3B4",
+    "#A9C7E6",
+    "#F8F1E3"
+  ],
+  "confettiCount": 30,
+  "allowRevealButton": true,
+  "endMessage": "",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours).",
+  "footerText": "From your wellbeing planner"
+}

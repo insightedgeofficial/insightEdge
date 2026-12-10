@@ -1,0 +1,39 @@
+{
+  "title": "Month-end note",
+  "titleHtml": "Month-end <em>note</em>",
+  "month": 5,
+  "monthLabel": "End of month {n}",
+  "theme": {
+    "ground": "#EFE4D3",
+    "ink": "#46382C",
+    "accent": "#C4855C",
+    "soft": "#F8F2E9"
+  },
+  "intro": "A small note to close the month. Scratch to see it.",
+  "scratchText": "Scratch here",
+  "revealLabel": "Reveal",
+  "anotherLabel": "",
+  "messages": [
+    "It was hot, you were tired, and you still kept going. That's a lot."
+  ],
+  "revealPercent": 55,
+  "brushSize": 28,
+  "foilColours": [
+    "#C4855C",
+    "#DFBCA5",
+    "#AC7551"
+  ],
+  "foilInk": "#583C29",
+  "confettiColours": [
+    "#C4855C",
+    "#E2C2AE",
+    "#E9A3B4",
+    "#A9C7E6",
+    "#F8F2E9"
+  ],
+  "confettiCount": 30,
+  "allowRevealButton": true,
+  "endMessage": "",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours).",
+  "footerText": "From your wellbeing planner"
+}

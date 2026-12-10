@@ -1,0 +1,39 @@
+{
+  "title": "Month-end note",
+  "titleHtml": "Month-end <em>note</em>",
+  "month": 9,
+  "monthLabel": "End of month {n}",
+  "theme": {
+    "ground": "#E0E1F5",
+    "ink": "#2B2F55",
+    "accent": "#8389D6",
+    "soft": "#F3F3FC"
+  },
+  "intro": "A small note to close the month. Scratch to see it.",
+  "scratchText": "Scratch here",
+  "revealLabel": "Reveal",
+  "anotherLabel": "",
+  "messages": [
+    "Someone is glad you exist, even if they forgot to say it this month. So we're saying it."
+  ],
+  "revealPercent": 55,
+  "brushSize": 28,
+  "foilColours": [
+    "#8389D6",
+    "#BBBEE8",
+    "#7379BC"
+  ],
+  "foilInk": "#3B3E60",
+  "confettiColours": [
+    "#8389D6",
+    "#C1C4EA",
+    "#E9A3B4",
+    "#A9C7E6",
+    "#F3F3FC"
+  ],
+  "confettiCount": 30,
+  "allowRevealButton": true,
+  "endMessage": "",
+  "supportLine": "If things feel too heavy, please talk to someone you trust. Tele-MANAS: 14416 (free, 24 hours).",
+  "footerText": "From your wellbeing planner"
+}

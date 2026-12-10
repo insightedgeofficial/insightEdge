@@ -9,7 +9,12 @@ const nextConfig: NextConfig = {
       destination: `/planner/m${String(i + 1).padStart(2, '0')}/index.html`,
       permanent: false,
     }));
-    return [...months, {source: '/planner', destination: '/planner/index.html', permanent: false},
+    const scratch = Array.from({length: 12}, (_, i) => ({
+      source: `/s${i + 1}`,
+      destination: `/planner/s${String(i + 1).padStart(2, '0')}/index.html`,
+      permanent: false,
+    }));
+    return [...months, ...scratch, {source: '/planner', destination: '/planner/index.html', permanent: false},
       {source: '/support', destination: '/planner/support/index.html', permanent: false}];
   },
   typescript: {
