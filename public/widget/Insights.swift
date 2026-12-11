@@ -1,10 +1,10 @@
 // InsightEdge website insights: a desktop card with live counts from insightedge.org.in,
-// refreshed every 5 minutes. Reads https://insightedge.org.in/api/stats with the private key in ~/InsightEdge insights/stats.key.
+// refreshed every 5 minutes. Reads https://www.insightedge.org.in/api/stats with the private key in ~/InsightEdge insights/stats.key.
 // Double-click to refresh; right-click for more. Drag to move.
 import AppKit
 import CoreText
 
-let statsURL = URL(string: "https://insightedge.org.in/api/stats")!
+let statsURL = URL(string: "https://www.insightedge.org.in/api/stats")!
 let keyFile = NSHomeDirectory() + "/InsightEdge insights/stats.key"
 
 func hex(_ v: Int, _ a: CGFloat = 1) -> NSColor {

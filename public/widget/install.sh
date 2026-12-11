@@ -10,7 +10,7 @@ KEY="${1:-}"
 [ -n "$KEY" ] || { echo "Give the private key: bash install.sh <key>"; exit 1; }
 command -v swiftc >/dev/null || { echo "swiftc is missing. Run: xcode-select --install, then run this again."; exit 1; }
 
-SRC="https://insightedge.org.in/widget"
+SRC="https://www.insightedge.org.in/widget"
 DIR="$HOME/InsightEdge insights"
 APP="$HOME/Applications/InsightEdge Insights.app"
 mkdir -p "$DIR/widget-app" "$APP/Contents/MacOS" "$APP/Contents/Resources"
@@ -39,7 +39,7 @@ swiftc -O -o "$APP/Contents/MacOS/InsightEdgeInsights" "$DIR/widget-app/Insights
 codesign --force -s - "$APP" >/dev/null 2>&1 || true
 
 # check the key works before opening the card
-code=$(curl -s -o /dev/null -w '%{http_code}' -H "x-stats-key: $KEY" https://insightedge.org.in/api/stats)
+code=$(curl -s -o /dev/null -w '%{http_code}' -H "x-stats-key: $KEY" https://www.insightedge.org.in/api/stats)
 [ "$code" = "200" ] || { echo "The key was not accepted (HTTP $code). Check the key and run again."; exit 1; }
 
 pkill -x InsightEdgeInsights 2>/dev/null || true
