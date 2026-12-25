@@ -17,6 +17,18 @@ const nextConfig: NextConfig = {
     return [...months, ...scratch, {source: '/planner', destination: '/planner/index.html', permanent: false},
       {source: '/support', destination: '/planner/support/index.html', permanent: false}];
   },
+  /* Website pages (static, from InsightEdge-content/website-combined) served at clean addresses. */
+  async rewrites() {
+    const pages = ['about', 'services', 'events', 'team', 'faq', 'contact', 'shop'];
+    return {
+      beforeFiles: [
+        {source: '/', destination: '/index.html'},
+        ...pages.map(p => ({source: `/${p}`, destination: `/${p}.html`})),
+      ],
+      afterFiles: [],
+      fallback: [],
+    };
+  },
   typescript: {
     ignoreBuildErrors: true,
   },

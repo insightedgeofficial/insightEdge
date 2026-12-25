@@ -11,7 +11,7 @@ const BOT = /bot|crawl|spider|slurp|preview|facebookexternalhit|whatsapp|telegra
 function pageName(path: string): string {
   const m = path.match(/^\/planner\/(m\d\d|s\d\d|support)\//);
   if (m) return '/planner/' + m[1];
-  return path.replace(/\/index\.html$/, '/').replace(/(.)\/$/, '$1') || '/';
+  return path.replace(/\/index\.html$/, '/').replace(/\.html$/, '').replace(/(.)\/$/, '$1') || '/';
 }
 
 export function middleware(req: NextRequest, event: NextFetchEvent) {

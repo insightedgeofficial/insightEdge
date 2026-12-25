@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shop | InsightEdge</title>
+<meta name="claude:search" content="A clickable prototype of the InsightEdge website, a psychology experiences studio. Visitors move between Home, About, Services, Events, Team, FAQ, Shop and Contact pages with a shared header and footer. Cream and deep green pages with Fraunces headings, rose accents and photo-led sections.">
+<style>
+@font-face{font-family:Fraunces;src:url(assets/Fraunces-Light.ttf);font-weight:300}
+@font-face{font-family:Fraunces;src:url(assets/Fraunces-LightItalic.ttf);font-weight:300;font-style:italic}
+@font-face{font-family:Outfit;src:url(assets/Outfit-Light.ttf)}
+@font-face{font-family:Outfit;src:url(assets/Outfit-Regular.ttf);font-weight:400}
+:root{color-scheme:light;--g:#183D2C;--d:#013D5A;--bg:#FCF3E3;--sage:#E3EED0;--cl:#BFDED7;--f:#9D5060;--fd:#D98B99;--ease:cubic-bezier(.65,0,.35,1)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--g);font-family:Fraunces,Georgia,serif;font-weight:300;overflow-x:clip}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--f);outline-offset:3px}
+nav{width:max-content;position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 18px;border-radius:99px;background:rgba(252,243,227,.75);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(24,61,44,.1);font-family:Outfit,sans-serif;font-size:15px}
+nav b{font-family:Fraunces;font-weight:300;font-size:17px;margin-right:14px}
+nav a{color:#183D2C;text-decoration:none;padding:8px 12px;border-radius:99px}
+nav a:hover,nav a.on{background:rgba(24,61,44,.08)}
+nav a.cta{background:#183D2C;color:#FCF3E3;padding:10px 18px}
+@media(max-width:760px){nav a:not(.cta){display:none}}
+.tag{position:fixed;left:16px;top:20px;z-index:11;background:#9D5060;color:#FCF3E3;font-family:Outfit,sans-serif;font-size:12px;padding:6px 12px;border-radius:99px}
+
+section{padding:clamp(110px,15vh,160px) max(5vw,16px) clamp(56px,8vw,96px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{font-weight:300;line-height:1.05;letter-spacing:-.02em;text-align:center}
+h1{font-size:clamp(42px,6.4vw,92px)}h2{font-size:clamp(36px,4.6vw,64px)}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--f)}
+.sub{text-align:center;font-size:clamp(17px,1.5vw,21px);line-height:1.55;max-width:640px;margin:22px auto 0;color:rgba(24,61,44,.82)}
+.sans{font-family:Outfit,sans-serif}
+
+/* Services-style button: outlined forest pill, fills forest on hover */
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:99px;font-family:Fraunces,serif;font-size:17px;color:var(--g);text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--g);overflow:hidden;isolation:isolate;transition:color .5s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g);transform:translateX(-101%);transition:transform .5s var(--ease)}
+.btn:hover,.btn:focus-visible{color:var(--bg)}.btn:hover::before,.btn:focus-visible::before{transform:none}
+.btn .ar{display:inline-block;transition:transform .4s var(--ease)}.btn:hover .ar{transform:translateX(4px)}
+.btn.full{width:100%}
+.btn[disabled]{opacity:.45;cursor:default}.btn[disabled]:hover{color:var(--g)}.btn[disabled]:hover::before{transform:translateX(-101%)}
+.btn.dk{color:var(--bg);box-shadow:inset 0 0 0 1.5px var(--bg)}.btn.dk::before{background:var(--bg)}.btn.dk:hover{color:var(--g)}
+.lnk{font-family:Outfit,sans-serif;font-size:15px;color:var(--g);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(24,61,44,.35);padding:10px 2px;transition:text-decoration-color .3s}
+.lnk:hover{text-decoration-color:var(--f)}
+
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(40px,6vw,72px)}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{display:flex;flex-direction:column;gap:18px}
+.card .ph{display:block;border-radius:22px;overflow:hidden;background:var(--sage)}
+.card .ph img{aspect-ratio:1;width:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.card .ph:hover img{transform:scale(1.03)}
+.card h3{font-weight:300;font-size:clamp(28px,2.6vw,36px);line-height:1.1}
+.kind{font-family:Outfit,sans-serif;font-size:15px;color:rgba(24,61,44,.75);margin-top:6px}
+.card p.ln{font-style:italic;font-size:18px;line-height:1.5}
+.price{font-family:Outfit,sans-serif;font-size:15px;display:inline-block;padding:6px 14px;border-radius:99px;background:var(--sage)}
+.card .row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:auto}
+
+/* detail */
+#detail[hidden],#list[hidden]{display:none}
+.back{display:inline-flex;align-items:center;gap:8px;margin-bottom:26px}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);margin-top:clamp(32px,5vw,56px);align-items:start}
+@media(max-width:860px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:22px;background:var(--sage);scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;aspect-ratio:1;object-fit:cover;scroll-snap-align:start}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:14px;background:rgba(252,243,227,.88);box-shadow:inset 0 0 0 1px rgba(24,61,44,.15);font-family:Outfit,sans-serif;font-size:20px;display:grid;place-items:center;transition:background .3s,opacity .3s}
+.gnav:hover{background:var(--bg)}.gnav[disabled]{opacity:0;pointer-events:none}
+.gnav.p{left:12px}.gnav.n{right:12px}
+.count{position:absolute;right:14px;bottom:14px;font-family:Outfit,sans-serif;font-size:13px;padding:4px 10px;border-radius:99px;background:rgba(252,243,227,.9)}
+.thumbs{display:flex;gap:10px;margin-top:12px;overflow-x:auto;padding:3px;scrollbar-width:none}.thumbs::-webkit-scrollbar{display:none}
+.thumbs button{flex:0 0 auto;width:72px;height:72px;border-radius:12px;overflow:hidden;opacity:.6;box-shadow:0 0 0 1.5px transparent;transition:opacity .35s,box-shadow .35s}
+.thumbs button img{width:100%;height:100%;object-fit:cover}
+.thumbs button.on{opacity:1;box-shadow:0 0 0 1.5px var(--g)}
+.thumbs button:hover{opacity:1}
+.info .kind{margin:0 0 14px}
+.info p{font-size:18px;line-height:1.6}
+.info h3{font-weight:300;font-size:22px;margin:28px 0 10px}
+.info ul{list-style:none;font-family:Outfit,sans-serif;font-size:16px;line-height:1.55}
+.info li{padding:9px 0;border-top:1px solid rgba(24,61,44,.12)}
+.buy{margin-top:30px;padding:24px;border-radius:22px;background:var(--sage);display:grid;gap:18px}
+.buy .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.buy .price{background:var(--bg)}
+.qlab{font-family:Outfit,sans-serif;font-size:15px}
+.step{display:inline-flex;align-items:center;border-radius:99px;box-shadow:inset 0 0 0 1.5px rgba(24,61,44,.3);background:var(--bg)}
+.step button{width:46px;height:46px;font-family:Outfit,sans-serif;font-size:20px;border-radius:99px;transition:background .3s}
+.step button:hover:not([disabled]){background:rgba(24,61,44,.08)}
+.step button[disabled]{opacity:.3;cursor:default}
+.step output{min-width:34px;text-align:center;font-family:Outfit,sans-serif;font-size:17px}
+.step.sm button{width:40px;height:40px;font-size:18px}
+.note{font-family:Outfit,sans-serif;font-size:14px;line-height:1.5;color:var(--f);max-height:0;opacity:0;overflow:hidden;transition:max-height .5s var(--ease),opacity .5s ease}
+.note.show{max-height:80px;opacity:1}
+.ship{font-family:Outfit,sans-serif;font-size:14px;line-height:1.5;color:rgba(24,61,44,.8)}
+
+/* good to know band */
+.band{background:var(--g);color:var(--bg)}
+.band h2 em{color:var(--fd)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:clamp(32px,5vw,56px)}
+@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+.facts div{border-top:1px solid rgba(252,243,227,.25);padding-top:18px}
+.facts b{display:block;font-weight:300;font-size:clamp(22px,2vw,28px)}
+.facts span{display:block;font-family:Outfit,sans-serif;font-size:16px;line-height:1.55;margin-top:8px;color:rgba(252,243,227,.8)}
+
+/* cart button + drawer */
+#cartBtn{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:20px;z-index:12;display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:10px 12px 10px 22px;border-radius:99px;background:var(--g);color:var(--bg);font-size:17px;box-shadow:0 10px 30px -12px rgba(24,61,44,.6);transition:transform .4s var(--ease)}
+#cartBtn:hover{transform:translateY(-2px)}
+#cartBtn .badge{min-width:30px;height:30px;padding:0 9px;border-radius:99px;background:var(--bg);color:var(--g);font-family:Outfit,sans-serif;font-size:15px;display:grid;place-items:center}
+#cartBtn.bump .badge{animation:bump .6s var(--ease)}
+@keyframes bump{40%{transform:scale(1.18)}}
+.scrim{position:fixed;inset:0;z-index:20;background:rgba(24,61,44,.35);opacity:0;visibility:hidden;transition:opacity .5s ease,visibility 0s .5s}
+.scrim.open{opacity:1;visibility:visible;transition:opacity .5s ease}
+#drawer{position:fixed;top:0;right:0;bottom:0;z-index:21;width:min(440px,100%);background:var(--bg);display:flex;flex-direction:column;transform:translateX(100%);visibility:hidden;transition:transform .55s var(--ease),visibility 0s .55s;box-shadow:-20px 0 50px -30px rgba(24,61,44,.5)}
+#drawer.open{transform:none;visibility:visible;transition:transform .55s var(--ease)}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:22px 20px 18px 24px;border-bottom:1px solid rgba(24,61,44,.12)}
+.dh h2{font-size:34px;text-align:left}
+.x{width:46px;height:46px;border-radius:14px;font-family:Outfit,sans-serif;font-size:22px;transition:background .3s}.x:hover{background:rgba(24,61,44,.08)}
+.items{flex:1;overflow-y:auto;padding:6px 24px}
+.item{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid rgba(24,61,44,.12)}
+.item img{width:84px;height:84px;border-radius:14px;object-fit:cover;background:var(--sage)}
+.item h4{font-weight:300;font-size:20px;line-height:1.2}
+.item .kind{font-size:14px;margin:2px 0 10px}
+.item .r{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.item .note{grid-column:1/-1}
+.empty{text-align:center;padding:56px 8px}
+.empty p{font-size:20px;margin-bottom:20px}
+.df{padding:20px 24px max(22px,env(safe-area-inset-bottom,0px));border-top:1px solid rgba(24,61,44,.12);display:grid;gap:12px}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:20px}
+.sum span:last-child{font-family:Outfit,sans-serif;font-size:15px;color:rgba(24,61,44,.75)}
+#payMsg{font-family:Outfit,sans-serif;font-size:15px;line-height:1.5;padding:12px 16px;border-radius:14px;background:var(--cl);display:none}
+#payMsg.show{display:block;animation:rise .5s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes lift{from{transform:translateY(16px)}}
+.fade{animation:lift .8s var(--ease) both}
+body.lock{overflow:hidden}
+@media(prefers-reduced-motion:reduce){*,*::before{transition-duration:.01ms!important;animation:none!important}html{scroll-behavior:auto}}
+</style><script>(function(){var I=window.IntersectionObserver;if(!I)return;try{new I(function(){},{root:document}).disconnect()}catch(e){return}var P=function(cb,o){o=Object.assign({},o||{});if(!o.root)o.root=document;return new I(cb,o)};P.prototype=I.prototype;window.IntersectionObserver=P})();</script>
+<link rel="stylesheet" href="site.css?v=16da0334">
+<link rel="icon" href="assets/icon.svg">
+<style>/* cart drawer sits above the shared header */.scrim{z-index:60!important}#drawer{z-index:61!important}</style>
+<style>
+#grid .card{gap:14px}
+.ie-ch{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:6px}
+.ie-ch h3{margin:0}
+.ie-pr{font-family:Outfit,sans-serif;font-size:15px;color:rgba(24,61,44,.7);white-space:nowrap}
+.ie-ln{font-family:Outfit,sans-serif;font-weight:300;font-size:16px;line-height:1.6;color:rgba(24,61,44,.78);margin:0}
+.ie-vd{align-self:flex-start;margin-top:8px}
+.info .kind{display:none}
+#list{padding-bottom:clamp(80px,12vh,140px)}
+</style>
+</head>
+<body>
+<header id="ieh"><a class="ie-brand" href="index.html" aria-label="InsightEdge home"><img src="assets/icon.svg" alt=""><span>InsightEdge</span></a><div class="ie-links" role="navigation" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="events.html">Events</a><a href="team.html">Team</a><a href="faq.html">FAQ</a><a href="shop.html" aria-current="page">Shop</a><a href="contact.html">Contact</a></div><a class="ie-book" href="contact.html?i=Explore%20Our%20Workshops">Book a workshop</a><button class="ie-menu" type="button" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button></header>
+
+<main>
+<section id="list">
+  <div class="wrap">
+    <h1 class="fade">Our <em>Shop</em></h1>
+    <p class="sub fade" style="animation-delay:.12s">Products made by psychologists.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="detail" hidden>
+  <div class="wrap">
+    <a class="lnk back" href="#shop">← Back to the shop</a>
+    <h2 id="dTitle"></h2>
+    <div class="dgrid">
+      <div class="gal">
+        <div class="stage">
+        <div class="track" id="track" tabindex="0" aria-label="Product photos"></div>
+        <button class="gnav p" id="prev" aria-label="Previous photo">←</button>
+        <button class="gnav n" id="next" aria-label="Next photo">→</button>
+        <span class="count" id="gcount"></span>
+        </div>
+        <div class="thumbs" id="thumbs"></div>
+      </div>
+      <div class="info">
+        <p class="kind" id="dKind"></p>
+        <p id="dDesc"></p>
+        <h3>What's <em>inside</em></h3>
+        <ul id="dInside"></ul>
+        <div class="buy">
+          <div class="top"><span class="price">Price coming soon</span>
+            <div style="display:flex;align-items:center;gap:12px"><span class="qlab" id="qlab">Quantity</span>
+              <div class="step" role="group" aria-labelledby="qlab"><button id="qMinus" aria-label="One fewer">−</button><output id="qVal" aria-live="polite">1</output><button id="qPlus" aria-label="One more">+</button></div></div></div>
+          <p class="note" id="qNote" aria-live="polite"></p>
+          <button class="btn full" id="addBtn">Add to cart <span class="ar">→</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="ief"><div class="ie-fhead"><h2>Experience <em>Designers</em></h2></div><div class="ie-fgrid"><div class="ie-fsub"><h3>InsightEdge</h3><form><input type="email" placeholder="Email" aria-label="Email" required><button type="submit">Subscribe</button></form></div><div><h3>Quick Links</h3><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="events.html">Events</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="ie-fc"><h3>Contact</h3><p><a href="mailto:insightedge.contact@gmail.com">insightedge.contact<wbr>@gmail.com</a></p><p><a href="tel:+919840421104">+91 9840421104</a></p></div><div><h3>Follow Us</h3><div class="ie-so"><a href="https://www.facebook.com/profile.php?id=61581207218457" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M15.5 8.5h-1.8a2 2 0 0 0-2 2V21.4M9 13.5h6"/></svg><span class="ie-sr">Facebook</span></a><a href="https://www.instagram.com/_insight.edge_?igsh=MXZnNndjOHJqb2k2Mw%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg><span class="ie-sr">Instagram</span></a><a href="https://www.linkedin.com/company/insight-edge1234/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/><path d="M8 10.5v6M8 7.6v.1M12 16.5v-6M12 13.2c0-1.6 1.1-2.7 2.4-2.7s2.1.9 2.1 2.6v3.4"/></svg><span class="ie-sr">LinkedIn</span></a></div></div></div><div class="ie-fbar">&copy; <span id="ie-year">2026</span> InsightEdge | Experience Designers</div></footer>
+<button id="cartBtn" aria-controls="drawer" aria-expanded="false">Cart <span class="badge" id="badge">0</span></button>
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+  <div class="dh"><h2 id="cartTitle">Your <em>cart</em></h2><button class="x" id="closeCart" aria-label="Close cart">✕</button></div>
+  <div class="items" id="items"></div>
+  <div class="df" id="foot">
+    <div class="sum"><span>Subtotal</span><span>To be confirmed</span></div>
+    <p id="payMsg" role="status">Payment is coming soon. Your cart is saved on this device, so it will be here when we open for orders.</p>
+    <button class="btn full" id="checkout">Checkout <span class="ar">→</span></button>
+  </div>
+</aside>
+
+<script>
+{
+const MAX = 10, KEY = 'ie-shop-cart';
+const P = [
+  { id:'little-corner', name:'Little Corner', title:'Little <em>Corner</em>', kind:'Undated wellbeing journal · A5',
+    line:'Three minutes a day, just for you.',
+    desc:'A spiral-bound journal made by psychologists, to be your safe space for a few minutes a day. There are no dates inside, so you can start on any morning and never fall behind.',
+    inside:['Twelve months of undated pages','Daily check-ins, feeling wheels and thought diaries','Mood and habit trackers, with space to reflect','Goal setting, a vision board and a self-help toolkit','A sticker book, and a letter to future you at the end'],
+    imgs:[['01-little-corner-front','Little Corner journal, front cover'],['03-little-corner-3d-angle','Little Corner journal standing at an angle'],['07-little-corner-open-weekly-spread','Little Corner open at a weekly spread'],['08-little-corner-open-feeling-wheel','Little Corner open at the feeling wheel'],['06-little-corner-flat-lay','Little Corner lying flat'],['02-little-corner-back','Little Corner journal, back cover']] },
+  { id:'quiet-circles', name:'Quiet Circles', title:'Quiet <em>Circles</em>', kind:'Mandala colouring notebook for adults',
+    line:'Thirty-six circles to slow down with.',
+    desc:'A spiral colouring notebook for adults who want a calm, screen-free pause. Six styles of mandala each move from gentle to finely detailed, so there is always a page that suits the energy you have.',
+    inside:['36 original mandalas in six styles: Blossom, Leaf & Feather, Sacred Geometry, Sun & Star, Wave & Shell, Paisley & Lace','Three levels marked on every page: Gentle, Flowing and Deep focus','One mandala per right-hand page, with a short cue on the left','A gentle settle-in to begin, and a colour test page'],
+    imgs:[['01-quiet-circles-notebook-front','Quiet Circles notebook, front cover'],['03-quiet-circles-notebook-3d-angle','Quiet Circles notebook standing at an angle'],['07-quiet-circles-notebook-open-blossom','Quiet Circles open at a Blossom mandala'],['08-quiet-circles-notebook-open-geometry','Quiet Circles open at a Sacred Geometry mandala'],['06-quiet-circles-notebook-flat-lay','Quiet Circles lying flat'],['02-quiet-circles-notebook-back','Quiet Circles notebook, back cover']] }
+];
+const src = f => `assets/shop/${f}.jpg`;
+const byId = id => P.find(p => p.id === id);
+const $ = id => document.getElementById(id);
+const clamp = n => Math.max(1, Math.min(MAX, n | 0));
+const limitMsg = 'That is the most we can send of this one, so there are enough to go round.';
+
+/* cart: { id: qty }, kept in localStorage */
+let cart = {};
+try { const s = JSON.parse(localStorage.getItem(KEY) || '{}'); for (const k in s) if (byId(k)) cart[k] = clamp(s[k]); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} };
+const total = () => Object.values(cart).reduce((a, b) => a + b, 0);
+
+/* grid */
+$('grid').innerHTML = P.map((p, i) => `<article class="card fade" style="animation-delay:${.2 + i * .12}s">
+  <a class="ph" href="#${p.id}" aria-label="View ${p.name}"><img loading="lazy" decoding="async" src="${src(p.imgs[0][0])}" alt="${p.imgs[0][1]}"></a>
+  <div class="ie-ch"><h3>${p.name}</h3><span class="ie-pr">Price coming soon</span></div>
+  <p class="ie-ln">${p.line}</p>
+  <a class="btn ie-vd" href="#${p.id}">View details <span class="ar">→</span></a>
+</article>`).join('');
+
+/* detail */
+let cur = null, qty = 1, slide = 0;
+const track = $('track');
+function showNote(el, on) { el.textContent = on ? limitMsg : ''; el.classList.toggle('show', on); }
+function inCart() { return cur ? (cart[cur.id] || 0) : 0; }
+function room() { return MAX - inCart(); }
+function drawQty() {
+  const r = room();
+  $('qVal').textContent = r > 0 ? qty : 0;
+  $('qMinus').disabled = qty <= 1 || r <= 0;
+  $('qPlus').disabled = qty >= r;
+  $('addBtn').disabled = r <= 0;
+  $('addBtn').firstChild.textContent = r <= 0 ? 'You have 10 in your cart ' : 'Add to cart ';
+  const n = $('qNote');
+  if (r <= 0) { n.textContent = 'You already have 10 in your cart, the most we can send per person.'; n.classList.add('show'); }
+  else if (qty >= r) { n.textContent = inCart() ? `You have ${inCart()} in your cart, so you can add ${r} more. The limit is 10 per person.` : 'You can order up to 10 of each product, so there are enough to go round.'; n.classList.add('show'); }
+  else showNote(n, false);
+}
+function openDetail(p) {
+  cur = p; qty = 1; slide = 0;
+  $('dTitle').innerHTML = p.title;
+  $('dKind').textContent = p.kind;
+  $('dDesc').textContent = p.desc;
+  $('dInside').innerHTML = p.inside.map(t => `<li>${t.replace(/&/g, '&amp;')}</li>`).join('');
+  track.innerHTML = p.imgs.map(([f, a], i) => `<img src="${src(f)}" alt="${a}" ${i ? 'loading="lazy"' : ''} draggable="false">`).join('');
+  $('thumbs').innerHTML = p.imgs.map(([f, a], i) => `<button data-i="${i}" aria-label="Photo ${i + 1}: ${a}"><img loading="lazy" decoding="async" src="${src(f)}" alt=""></button>`).join('');
+  track.scrollLeft = 0;
+  drawSlide(); drawQty();
+  document.title = p.name + ' · InsightEdge Shop sample';
+}
+function drawSlide() {
+  const n = cur.imgs.length;
+  $('prev').disabled = slide <= 0; $('next').disabled = slide >= n - 1;
+  $('gcount').textContent = `${slide + 1} / ${n}`;
+  [...$('thumbs').children].forEach((b, i) => { b.classList.toggle('on', i === slide); b.setAttribute('aria-current', i === slide); });
+}
+function go(i) {
+  slide = Math.max(0, Math.min(cur.imgs.length - 1, i));
+  track.scrollTo({ left: slide * track.clientWidth, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  drawSlide();
+}
+let st;
+const sync = () => { const i = Math.round(track.scrollLeft / track.clientWidth); if (i !== slide) { slide = i; drawSlide(); } };
+track.addEventListener('scroll', () => { clearTimeout(st); st = setTimeout(sync, 140); });
+track.addEventListener('scrollend', () => { clearTimeout(st); sync(); });
+track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(slide + 1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(slide - 1); } });
+$('prev').onclick = () => go(slide - 1);
+$('next').onclick = () => go(slide + 1);
+$('thumbs').onclick = e => { const b = e.target.closest('button'); if (b) go(+b.dataset.i); };
+$('qMinus').onclick = () => { qty = Math.max(1, qty - 1); drawQty(); };
+$('qPlus').onclick = () => { qty = Math.min(room(), qty + 1); drawQty(); };
+$('addBtn').onclick = () => {
+  if (room() <= 0) return;
+  cart[cur.id] = clamp(inCart() + qty); save(); qty = 1;
+  drawCart(); drawQty(); openCart(); bump();
+};
+
+/* routing on #name */
+function route() {
+  const p = byId(location.hash.slice(1));
+  $('list').hidden = !!p; $('detail').hidden = !p;
+  if (p) { openDetail(p); window.scrollTo(0, 0); }
+  else { cur = null; document.title = 'InsightEdge Shop sample'; }
+}
+addEventListener('hashchange', route);
+
+/* drawer */
+const drawer = $('drawer'), scrim = $('scrim'), cb = $('cartBtn');
+let lastFocus = null;
+function bump() { cb.classList.remove('bump'); void cb.offsetWidth; cb.classList.add('bump'); }
+function openCart() { lastFocus = document.activeElement; drawer.classList.add('open'); scrim.classList.add('open'); document.body.classList.add('lock'); cb.setAttribute('aria-expanded', 'true'); setTimeout(() => $('closeCart').focus(), 60); }
+function closeCart() { drawer.classList.remove('open'); scrim.classList.remove('open'); document.body.classList.remove('lock'); cb.setAttribute('aria-expanded', 'false'); $('payMsg').classList.remove('show'); (lastFocus || cb).focus(); }
+cb.onclick = openCart; $('closeCart').onclick = closeCart; scrim.onclick = closeCart;
+addEventListener('keydown', e => {
+  if (!drawer.classList.contains('open')) return;
+  if (e.key === 'Escape') closeCart();
+  if (e.key === 'Tab') { const f = [...drawer.querySelectorAll('button,a[href]')].filter(x => !x.disabled && x.offsetParent); if (!f.length) return; const a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+});
+function drawCart() {
+  const ids = Object.keys(cart);
+  $('badge').textContent = total();
+  cb.setAttribute('aria-label', `Cart, ${total()} item${total() === 1 ? '' : 's'}`);
+  $('foot').style.display = ids.length ? '' : 'none';
+  $('items').innerHTML = ids.length ? ids.map(id => { const p = byId(id), q = cart[id]; return `<div class="item" data-id="${id}">
+    <img loading="lazy" decoding="async" src="${src(p.imgs[0][0])}" alt="">
+    <div><h4>${p.name}</h4><p class="kind">Price coming soon</p>
+      <div class="r"><div class="step sm" role="group" aria-label="Quantity of ${p.name}"><button data-a="-" aria-label="One fewer" ${q <= 1 ? 'disabled' : ''}>−</button><output>${q}</output><button data-a="+" aria-label="One more" ${q >= MAX ? 'disabled' : ''}>+</button></div>
+      <button class="lnk" data-a="x">Remove</button></div></div>
+    <p class="note ${q >= MAX ? 'show' : ''}">${q >= MAX ? limitMsg : ''}</p></div>`; }).join('')
+    : `<div class="empty"><p>Your cart is empty for now.</p><a class="btn" href="#shop" id="browse">Browse the shop <span class="ar">→</span></a></div>`;
+  const br = $('browse'); if (br) br.onclick = closeCart;
+}
+$('items').onclick = e => {
+  const b = e.target.closest('button[data-a]'); if (!b) return;
+  const id = b.closest('.item').dataset.id, a = b.dataset.a;
+  if (a === 'x') delete cart[id]; else cart[id] = clamp(cart[id] + (a === '+' ? 1 : -1));
+  save(); drawCart(); if (cur) drawQty();
+  const nb = $('items').querySelector(`.item[data-id="${id}"] button[data-a="${a}"]`);
+  (nb && !nb.disabled ? nb : $('closeCart')).focus();
+};
+
+/* Razorpay hook: replace the body of this one function when payment is ready.
+   It receives the cart as [{ id, name, qty }]. */
+function startCheckout(items) {
+  $('payMsg').classList.add('show');
+  return items;
+}
+$('checkout').onclick = () => startCheckout(Object.keys(cart).map(id => ({ id, name: byId(id).name, qty: cart[id] })));
+
+/* other tabs keep in step */
+addEventListener('storage', e => { if (e.key !== KEY) return; try { cart = {}; const s = JSON.parse(e.newValue || '{}'); for (const k in s) if (byId(k)) cart[k] = clamp(s[k]); } catch (x) {} drawCart(); if (cur) drawQty(); });
+
+drawCart(); route();
+}
+</script>
+<script src="site.js?v=16da0334"></script>
+</body></html>
