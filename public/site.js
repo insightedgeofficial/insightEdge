@@ -49,3 +49,12 @@
   // at the very bottom of the page, show anything still waiting
   addEventListener('scroll',function(){if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)document.querySelectorAll('.ie-hold').forEach(function(e){io.unobserve(e);rel(e)})},{passive:true});
 })();
+
+/* Smoothness: looping animations (photo strips, tickers, spinners) pause while they are off screen. */
+(function(){
+  if(!('IntersectionObserver' in window)||!document.getAnimations)return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('ie-off',!e.isIntersecting)})},{rootMargin:'120px 0px'});
+  var st=document.createElement('style');st.textContent='.ie-off,.ie-off *{animation-play-state:paused!important}';document.head.appendChild(st);
+  var scan=function(){document.getAnimations().forEach(function(a){var ef=a.effect,t=ef&&ef.target;if(!t||ef.pseudoElement||t._ieo)return;if(ef.getTiming().iterations!==Infinity)return;t._ieo=1;io.observe(t)})};
+  addEventListener('load',function(){scan();setTimeout(scan,2500);setTimeout(scan,7000)});
+})();

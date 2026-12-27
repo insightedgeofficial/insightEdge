@@ -669,7 +669,7 @@ body[data-d2="3"] .chat .bb:not(.me){background:#FCF3E3}
 html.rs *,html.rs *::before,html.rs *::after{transition:none!important;animation:none!important}
 section:not(.in) *,section:not(.in)::before,section:not(.in)::after{animation-play-state:paused!important}
 </style><script>(function(){var I=window.IntersectionObserver;if(!I)return;try{new I(function(){},{root:document}).disconnect()}catch(e){return}var P=function(cb,o){o=Object.assign({},o||{});if(!o.root)o.root=document;return new I(cb,o)};P.prototype=I.prototype;window.IntersectionObserver=P})();</script>
-<link rel="stylesheet" href="site.css?v=16da0334">
+<link rel="stylesheet" href="site.css?v=97a569f7">
 <link rel="icon" href="assets/icon.svg">
 <style>/* no decorative circles or half-circles anywhere (user, 23 Dec) */#close .c1::before,#close .c1::after,.c1::before,.c1::after,.np::before,.np::after,.sepr .lg i{display:none!important;content:none!important}</style>
 </head><body data-s="5" data-d2="3">
@@ -913,12 +913,12 @@ const tick=()=>{const t=W[w];if(!del){i++;el.textContent=t.slice(0,i);if(i===t.l
 const c9=document.querySelector('.c9');let mx=null,t0=performance.now();
 c9.addEventListener('mousemove',e=>{const r=c9.getBoundingClientRect();mx=[e.clientX-r.left,e.clientY-r.top];c9.style.setProperty('--x',mx[0]+'px');c9.style.setProperty('--y',mx[1]+'px')});
 c9.addEventListener('mouseleave',()=>mx=null);
-const wander=t=>{if(!mx&&c9.offsetParent){const s=(t-t0)/1000,r=c9.getBoundingClientRect();c9.style.setProperty('--x',(50+32*Math.sin(s*.5))*r.width/100+'px');c9.style.setProperty('--y',(50+28*Math.sin(s*.8+1))*r.height/100+'px')}requestAnimationFrame(wander)};requestAnimationFrame(wander);
+let c9v=false;new IntersectionObserver(es=>{c9v=es[0].isIntersecting}).observe(c9);const wander=t=>{if(!mx&&c9v){const s=(t-t0)/1000,r=c9.getBoundingClientRect();c9.style.setProperty('--x',(50+32*Math.sin(s*.5))*r.width/100+'px');c9.style.setProperty('--y',(50+28*Math.sin(s*.8+1))*r.height/100+'px')}requestAnimationFrame(wander)};requestAnimationFrame(wander);
 const big=document.querySelector('.big');if(matchMedia('(hover:none)').matches)new IntersectionObserver(es=>es.forEach(e=>big.classList.toggle('hv',e.isIntersecting)),{rootMargin:'0px 0px -30% 0px'}).observe(big);})();
 </script>
 <script>
 (function(){const r=document.querySelector('.r2'),RP=['dg-vaishnav-7','dmt-workshop-2','jito-art-therapy-5','pd-corporate-2','dg-vaishnav-6','dmt-workshop-3','jito-art-therapy-2','pd-corporate-1'];const one=RP.map(n=>`<img src="assets/ev/${n}.jpg" alt="" loading="lazy">`).join('');r.innerHTML=one+one;
 document.querySelectorAll('#pick button[data-d2]').forEach(b=>b.addEventListener('click',()=>{document.body.dataset.d2=b.dataset.d2;document.querySelectorAll('#pick button[data-d2]').forEach(x=>x.classList.toggle('on',x===b));const c=document.getElementById('close');document.documentElement.style.scrollBehavior='auto';scrollTo(0,c.getBoundingClientRect().top+scrollY-innerHeight*.45)}));})();
 </script>
-<script src="site.js?v=16da0334"></script>
+<script src="site.js?v=97a569f7"></script>
 </body></html>

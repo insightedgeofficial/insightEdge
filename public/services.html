@@ -313,7 +313,7 @@ h1 em,h2 em{font-style:italic;color:#9D5060}
 @keyframes chipsrun{to{transform:translateX(-50%)}}
 section:not(.in) *,section:not(.in)::before,section:not(.in)::after{animation-play-state:paused!important}
 </style><script>(function(){var I=window.IntersectionObserver;if(!I)return;try{new I(function(){},{root:document}).disconnect()}catch(e){return}var P=function(cb,o){o=Object.assign({},o||{});if(!o.root)o.root=document;return new I(cb,o)};P.prototype=I.prototype;window.IntersectionObserver=P})();</script>
-<link rel="stylesheet" href="site.css?v=16da0334">
+<link rel="stylesheet" href="site.css?v=97a569f7">
 <link rel="icon" href="assets/icon.svg">
 <style>
 #arch{background:#FCF3E3}#arch>i,#arch>b,#arch .mo,#arch .fs{display:none!important}
@@ -504,5 +504,5 @@ let di=2,tm;const tick=()=>{di++;const pane=a.querySelectorAll('.ie-pn>div')[di%
 const go=()=>{clearInterval(tm);tm=setInterval(tick,1900)};
 if(op.classList.contains('in'))setTimeout(go,1800);else new MutationObserver((m,o)=>{if(op.classList.contains('in')){o.disconnect();setTimeout(go,1800)}}).observe(op,{attributes:true,attributeFilter:['class']})})();
 </script>
-<script src="site.js?v=16da0334"></script>
+<script src="site.js?v=97a569f7"></script>
 </body></html>
