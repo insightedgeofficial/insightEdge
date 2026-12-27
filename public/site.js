@@ -21,7 +21,7 @@
    When a section starts its animation, anything inside it that is still below the screen
    is held (hidden, its own animations paused) and released when it scrolls into view. */
 (function(){
-  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  if(innerWidth<700||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return; // phones skip this: measuring every element mid-scroll causes hitches
   var st=document.createElement('style');
   st.textContent='.ie-hold{opacity:0!important;translate:0 28px!important}.ie-hold,.ie-hold *{animation-play-state:paused!important}.ie-rel{transition:opacity .75s ease,translate .85s cubic-bezier(.2,.8,.2,1)!important}';
   document.head.appendChild(st);

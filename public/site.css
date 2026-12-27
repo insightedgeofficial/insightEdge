@@ -98,3 +98,9 @@ a.ie-link .ie-ar{display:inline-block;animation:ie-nudge 1.6s ease-in-out infini
 @keyframes ie-pop{to{transform:scale(1)}}
 @keyframes ie-in{to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){#ie-shop .ie-in{animation-duration:.01s;animation-delay:0s}}
+
+/* ---------- phones: lighter rendering ---------- */
+@media(max-width:699px){
+ html,body{overflow-x:clip!important}
+ h1,h2,h3,h1 *,h2 *,h3 *,p,p *,.wd,.wd2,.sub{filter:none!important}
+}
