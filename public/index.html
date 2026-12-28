@@ -340,6 +340,7 @@ nav a.cta{background:#183D2C;color:#FCF3E3;padding:10px 18px}
 #doors .b1{min-height:0;padding:72px 0 24px}#doors .b2{min-height:0}#ideas{padding-top:24px!important}#irail{transform:scaleY(1)!important}}</style>
 <style>@media(max-width:699px){#hero{height:100lvh!important}}</style>
 <style>#ie-tm{visibility:hidden;transition:opacity .35s ease,visibility 0s .35s}#ie-tm.on{visibility:visible;transition:opacity .35s ease}</style>
+<style>@media(max-width:699px){#hero h1{font-size:clamp(56px,16vw,84px)}#hero .sub{font-size:18px}}</style>
 </head>
 <body>
 <header id="ieh" style="opacity:0"><a class="ie-brand" href="index.html" aria-label="InsightEdge home"><img src="assets/icon.svg" alt=""><span>InsightEdge</span></a><div class="ie-links" role="navigation" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="events.html">Events</a><a href="team.html">Team</a><a href="faq.html">FAQ</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a></div><a class="ie-book" href="contact.html?i=Explore%20Our%20Workshops">Book a workshop</a><button class="ie-menu" type="button" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button></header>
@@ -425,7 +426,7 @@ const eout=x=>1-Math.pow(1-x,3);
 const ein=x=>x*x*x;
 function spring(x,w=16,z=.42){if(x<=0)return 0;const wd=w*Math.sqrt(1-z*z);return 1-Math.exp(-z*w*x)*(Math.cos(wd*x)+(z*w/wd)*Math.sin(wd*x))}
 let W,H,s,cx,cy,diag,dpr;
-function size(){dpr=Math.min(innerWidth<700?1.5:2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);s=Math.min(W/1600,H/1000);cx=W/2;cy=H/2;diag=Math.hypot(W,H)/2;layout()}
+function size(){dpr=Math.min(innerWidth<700?1.5:2,devicePixelRatio||1);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);s=W<700?Math.min(W/560,H/900):Math.min(W/1600,H/1000);cx=W/2;cy=H/2;diag=Math.hypot(W,H)/2;layout()}
 
 // word breakdown layout
 const chars=['ı','n','s','i','g','h','t','e','d','g','e'],grp=[0,0,1,1,1,1,1,2,2,2,2];
@@ -482,7 +483,7 @@ function seek(t){
     chars.forEach((c,i)=>{const q=letterState(i,t);if(q.al<=0)return;ctx.save();ctx.globalAlpha=q.al;ctx.translate(q.x+L.w[i]/2,q.y);ctx.rotate(q.rot);ctx.font=fontFor(grp[i],L.F);ctx.fillStyle=grp[i]==2?C.felt:C.ground;ctx.fillText(c,-L.w[i]/2,0);ctx.restore()});
     const q0=letterState(0,t);ltt={x:q0.x+L.w[0]/2,y:q0.y-L.ty};
     caps.forEach((c,g)=>{const a=seg(t,2.95+g*.12,3.25+g*.12)*(1-seg(t,3.9,4.1));if(a<=0)return;const yo=(1-eout(seg(t,2.95+g*.12,3.35+g*.12)))*14*s;
-      ctx.globalAlpha=a;ctx.textAlign='center';ctx.fillStyle=C.ground;ctx.font='400 '+Math.max(15,26*s)+'px Outfit';ctx.fillText(c[1],L.gc[g],L.base+L.F*.5+yo);ctx.globalAlpha=1});
+      ctx.globalAlpha=a;ctx.textAlign='center';ctx.fillStyle=C.ground;ctx.font='400 '+(W<700?Math.min(14,W*.036):Math.max(15,26*s))+'px Outfit';ctx.fillText(c[1],L.gc[g],L.base+L.F*.5+yo);ctx.globalAlpha=1});
   }
   // ---------- D: the room opens (green circle grows out of the dot)
   if(t>6.4&&t<8.0){const R=diag*1.08*eio(seg(t,6.45,6.95));ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fillStyle=C.ground;ctx.fill()}
@@ -520,7 +521,7 @@ function seek(t){
 let t0=0,raf=0,hop=-1,fixed=null;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const scrub=$('scrub');
-function frame(){const t=fixed!=null?fixed:Math.min(END,(performance.now()-t0)/1000);seek(remap(t));const busy=fixed!=null||t<END||(hop>0&&performance.now()/1000-hop<1.3);raf=busy?requestAnimationFrame(frame):0}
+function frame(){const t=fixed!=null?fixed:Math.min(END,(performance.now()-t0)/1000);seek(remap(t));const busy=fixed!=null||t<END||(hop>0&&performance.now()/1000-hop<1.3);raf=busy?requestAnimationFrame(frame):0;if(t>=END&&window._ieUnlock)window._ieUnlock()}
 function start(at=0){t0=performance.now()-at*1000}
 $('skip').onclick=()=>start(END);$('replay').onclick=()=>{fixed=null;start(0)};
 $('h1').addEventListener('pointerenter',()=>{hop=performance.now()/1000;if(!raf)frame()});
@@ -600,7 +601,7 @@ function mobDoors(){if(window._md)return;window._md=1;window.S2=1;room.style.tra
  const io=new IntersectionObserver(es=>{if(!es[0].isIntersecting)return;io.disconnect();const t0=performance.now();const run=now=>{const u=Math.min(1,(now-t0)/2200);ideasFrame(.3+.52*u);if(now-t0<3600)requestAnimationFrame(run)};requestAnimationFrame(run)},{threshold:.2});io.observe($('ideas'));
  addEventListener('resize',()=>{if(innerWidth>=700&&!window._dfr){window._dfr=1;requestAnimationFrame(doorFrame)}})}
 requestAnimationFrame(doorFrame);
-if(innerWidth<700){const sk=()=>{if(!t0)return;if(fixed==null&&(performance.now()-t0)/1000<END){start(END);if(!raf)frame()}removeEventListener('touchstart',sk);removeEventListener('scroll',sk)};addEventListener('touchstart',sk,{passive:true});addEventListener('scroll',sk,{passive:true})}
+if(innerWidth<700&&!reduce){const de=document.documentElement;de.style.overflow='hidden';window._ieUnlock=()=>{de.style.overflow='';window._ieUnlock=null};setTimeout(()=>window._ieUnlock&&window._ieUnlock(),8000)}
 Promise.all(['300 40px Fraunces','italic 300 40px Fraunces','400 20px Outfit'].map(f=>document.fonts.load(f))).then(()=>{size();start(reduce?END:0);frame()});
 }
 </script>
