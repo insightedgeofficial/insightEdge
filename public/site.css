@@ -108,3 +108,7 @@ a.ie-link .ie-ar{display:inline-block;animation:ie-nudge 1.6s ease-in-out infini
  #close .mini .s,.seat i{box-shadow:none!important}
  .mini .free{animation:none!important}
 }
+/* phones: content appears in place as you scroll (no slide/fade reveals); looping strips and the home intro still move */
+@media(max-width:699px){
+ *,*::before,*::after{transition-duration:0s!important;transition-delay:0s!important}
+}
