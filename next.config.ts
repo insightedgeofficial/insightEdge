@@ -17,12 +17,22 @@ const nextConfig: NextConfig = {
     return [...months, ...scratch, {source: '/planner', destination: '/planner/index.html', permanent: false},
       {source: '/support', destination: '/planner/support/index.html', permanent: false}];
   },
+  /* Photos, fonts and the shared css/js: phones keep them for a day instead of re-checking each file on every visit
+     (site.css/site.js are loaded with a ?v= version, so updates still show at once). */
+  async headers() {
+    return [
+      {source: '/assets/:path*', headers: [{key: 'Cache-Control', value: 'public, max-age=86400, stale-while-revalidate=604800'}, {key: 'Vary', value: 'User-Agent'}]},
+      {source: '/site.:ext(css|js)', headers: [{key: 'Cache-Control', value: 'public, max-age=31536000, immutable'}]},
+    ];
+  },
   /* Website pages (static, from InsightEdge-content/website-combined) served at clean addresses. */
   async rewrites() {
     const pages = ['about', 'services', 'events', 'team', 'faq', 'contact', 'shop'];
     return {
       beforeFiles: [
         {source: '/', destination: '/index.html'},
+        /* Phones get lighter photos (longest side 700px, in public/assets-m) so scrolling never stalls decoding big images. */
+        {source: '/assets/:path(.*\\.jpg)', has: [{type: 'header', key: 'user-agent', value: '(?i).*(iphone|ipod|android.*mobile|windows phone|mobile safari).*'}], destination: '/assets-m/:path'},
         ...pages.map(p => ({source: `/${p}`, destination: `/${p}.html`})),
       ],
       afterFiles: [],

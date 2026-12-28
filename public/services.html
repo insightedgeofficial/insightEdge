@@ -314,7 +314,7 @@ h1 em,h2 em{font-style:italic;color:#9D5060}
 section:not(.in) *,section:not(.in)::before,section:not(.in)::after{animation-play-state:paused!important}
 </style><script>(function(){var I=window.IntersectionObserver;if(!I)return;try{new I(function(){},{root:document}).disconnect()}catch(e){return}var P=function(cb,o){o=Object.assign({},o||{});if(!o.root)o.root=document;return new I(cb,o)};P.prototype=I.prototype;window.IntersectionObserver=P})();</script>
 <script>(function(){var A=window.addEventListener;window.addEventListener=function(t,f,o){if(t==='scroll'&&typeof f==='function'){var q=0,ev;var g=function(e){ev=e;if(q)return;q=requestAnimationFrame(function(){q=0;f.call(window,ev)})};f._ieg=g;return A.call(window,t,g,o)}return A.apply(window,arguments)};var R=window.removeEventListener;window.removeEventListener=function(t,f,o){return R.call(window,t,(t==='scroll'&&f&&f._ieg)||f,o)}})();</script>
-<link rel="stylesheet" href="site.css?v=019cf61d">
+<link rel="stylesheet" href="site.css?v=eca9e987">
 <link rel="icon" href="assets/icon.svg">
 <style>
 #arch{background:#FCF3E3}#arch>i,#arch>b,#arch .mo,#arch .fs{display:none!important}
@@ -505,5 +505,5 @@ let di=2,tm;const tick=()=>{di++;const pane=a.querySelectorAll('.ie-pn>div')[di%
 const go=()=>{clearInterval(tm);tm=setInterval(tick,1900)};
 if(op.classList.contains('in'))setTimeout(go,1800);else new MutationObserver((m,o)=>{if(op.classList.contains('in')){o.disconnect();setTimeout(go,1800)}}).observe(op,{attributes:true,attributeFilter:['class']})})();
 </script>
-<script src="site.js?v=019cf61d"></script>
+<script src="site.js?v=eca9e987"></script>
 </body></html>
